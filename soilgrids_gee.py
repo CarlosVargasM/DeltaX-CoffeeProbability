@@ -12,6 +12,7 @@ PROPERTIES = {
     "sand": (10, "%"),
     "silt": (10, "%"),
     "clay": (10, "%"),
+    "cec": (10, "cmol(c)/kg"),
 }
 DEPTHS = ("0-5", "5-15", "15-30", "30-60", "60-100", "100-200")
 COUNTRIES = ("El Salvador", "República Dominicana", "Perú", "Panamá")
