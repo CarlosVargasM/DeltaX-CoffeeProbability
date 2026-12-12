@@ -1,0 +1,6 @@
+# Soil — metodología y fuentes
+- [ISRIC SoilGrids 2.0](https://docs.isric.org/globaldata/soilgrids/): 250 m, seis profundidades; predicciones con incertidumbre, CC BY 4.0. [Artículo científico](https://doi.org/10.5194/soil-7-217-2021).
+- [ISRIC WCS](https://docs.isric.org/globaldata/soilgrids/wcs.html) y [catálogo cartográfico](https://maps.isric.org/soilgrids.html). REST pausada según ISRIC al 12-12-2026. Se incorporan capas WMS para visualización; no se presentan valores de pH, SOC o textura sin extracción validada.
+- [ISRIC GEE](https://docs.isric.org/globaldata/soilgrids/access_on_gee.html): se recupera motor soilgrids_gee.py de la rama previa y se añade Panamá. Requiere credenciales GEE; no se incluyen credenciales. 
+- [Open-Meteo](https://open-meteo.com/en/docs) humedad volumétrica modelada por profundidad. Consulta horaria 3 días, no observación de parcela. API pública para evaluación; uso comercial requiere autorización.
+- [Estándar territorial](https://github.com/CarlosVargasM/DeltaX-AgroEconomy/blob/main/docs/designs/territorial-standard.json). Explorador común y selección puntual en mapa; falta enlace entre polígonos y análisis agregado. Registros de campo previos preservados. No inventar límites de fertilidad, erosión, humedad crítica o capacidad productiva.
