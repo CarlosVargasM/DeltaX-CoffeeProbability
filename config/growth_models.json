@@ -1,5 +1,4 @@
 {
-  "review_date": "2026-12-19",
   "priority_project": "DeltaX-CoffeeProbability",
   "pilots": [
     {
@@ -56,8 +55,8 @@
     "species_variety": "LEAF/Meta, confirmación fotográfica y evidencia complementaria",
     "other_projects": "deferred",
     "automatic_satellite_download": false,
-    "unvalidated_ages": "report only explicitly uncalibrated size-equivalent scenarios; no confirmed chronological ages"
+    "unvalidated_ages": "Entregar estimaciones producidas por los modelos con parámetros originales; distinguir edad estimada de observada. No exigir calibración ni validación de campo adicional.",
+    "execution": "Integrar, corregir compatibilidad, ejecutar y publicar resultados disponibles; comprobar funcionamiento técnico sin alterar parámetros originales."
   },
-  "limitations_register": "docs/implementation_limits.md",
-  "calibration_date": "2026-12-19"
+  "limitations_register": "docs/implementation_limits.md"
 }
