@@ -21,34 +21,43 @@
       "priority": 1,
       "source": "https://www.mdpi.com/2077-0472/14/10/1723",
       "purpose": "Edad estimada a partir de altura y diámetro basal",
-      "status": "pending_parameter_verification"
+      "status": "published_equations_implemented_tests_passed",
+      "path": "growth_logistic.py",
+      "test_run": 49825903190
     },
     {
       "id": "caf2021",
       "priority": 2,
       "source": "https://doi.org/10.5281/zenodo.5862195",
       "purpose": "Crecimiento y sombra",
-      "status": "pending_upstream_validation"
+      "status": "upstream_catalogue_verified_native_execution_pending",
+      "version": "1.1",
+      "reference_checksum": "md5:38e84463cbab549308e1f4ac64888c68"
     },
     {
       "id": "embrapa_2025",
       "priority": 3,
       "source": "https://doi.org/10.48432/4HRRJQ",
       "purpose": "Etapas, poda y renovación",
-      "status": "pending_upstream_validation"
+      "status": "adapted_ensemble_code_compiles_original_hierarchical_pipeline_and_reference_execution_pending",
+      "path": "growth_stages.py"
     },
     {
       "id": "dynacof",
       "priority": 4,
       "source": "https://github.com/VEZY/DynACof",
       "purpose": "Simulación de crecimiento, biomasa, agua y sombra",
-      "status": "pending_upstream_validation"
+      "status": "native_R_adapter_written_execution_pending",
+      "path": "models/run_dynacof.R",
+      "license": "GPL-3.0"
     }
   ],
   "constraints": {
     "species_variety": "LEAF/Meta, confirmación fotográfica y evidencia complementaria",
     "other_projects": "deferred",
     "automatic_satellite_download": false,
-    "unvalidated_ages": false
-  }
+    "unvalidated_ages": "report only explicitly uncalibrated size-equivalent scenarios; no confirmed chronological ages"
+  },
+  "limitations_register": "docs/implementation_limits.md",
+  "calibration_date": "2026-12-19"
 }
