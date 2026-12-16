@@ -1,0 +1,54 @@
+{
+  "review_date": "2026-12-19",
+  "priority_project": "DeltaX-CoffeeProbability",
+  "pilots": [
+    {
+      "name": "San Carlos Dos",
+      "country": "SV",
+      "cultivation": "shade",
+      "canonical_id": null
+    },
+    {
+      "name": null,
+      "country": "SV",
+      "cultivation": "full_sun",
+      "canonical_id": null
+    }
+  ],
+  "models": [
+    {
+      "id": "logistic_cr_2024",
+      "priority": 1,
+      "source": "https://www.mdpi.com/2077-0472/14/10/1723",
+      "purpose": "Edad estimada a partir de altura y diámetro basal",
+      "status": "pending_parameter_verification"
+    },
+    {
+      "id": "caf2021",
+      "priority": 2,
+      "source": "https://doi.org/10.5281/zenodo.5862195",
+      "purpose": "Crecimiento y sombra",
+      "status": "pending_upstream_validation"
+    },
+    {
+      "id": "embrapa_2025",
+      "priority": 3,
+      "source": "https://doi.org/10.48432/4HRRJQ",
+      "purpose": "Etapas, poda y renovación",
+      "status": "pending_upstream_validation"
+    },
+    {
+      "id": "dynacof",
+      "priority": 4,
+      "source": "https://github.com/VEZY/DynACof",
+      "purpose": "Simulación de crecimiento, biomasa, agua y sombra",
+      "status": "pending_upstream_validation"
+    }
+  ],
+  "constraints": {
+    "species_variety": "LEAF/Meta, confirmación fotográfica y evidencia complementaria",
+    "other_projects": "deferred",
+    "automatic_satellite_download": false,
+    "unvalidated_ages": false
+  }
+}
