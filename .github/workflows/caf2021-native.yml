@@ -1,0 +1,44 @@
+name: CAF2021 native reference execution
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/caf2021-native.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install native toolchain
+        run: sudo apt-get update && sudo apt-get install -y gfortran r-base-core
+      - run: python models/prepare_caf2021.py > caf-source.log
+      - name: Compile exact upstream Fortran with PIC
+        run: |
+          set -eu
+          root=$(find caf2021-reference/native -mindepth 1 -maxdepth 1 -type d -print -quit)
+          cd "$root"
+          gfortran -O3 -fPIC -fdefault-real-8 -c model/declare_parameters.f90 model/environment.f90 model/abovegroundres.f90 model/management.f90 model/tree.f90 model/shade.f90 model/scaling.f90 model/coffee.f90 model/belowgroundres.f90 model/soil.f90 model/set_params.f90 model/CAF2021.f90
+          gfortran -shared -o CAF2021.DLL declare_parameters.o environment.o abovegroundres.o management.o tree.o shade.o scaling.o coffee.o belowgroundres.o soil.o set_params.o CAF2021.o
+      - name: Execute original published site cases, no calibration
+        run: |
+          set -eu
+          root=$(find caf2021-reference/native -mindepth 1 -maxdepth 1 -type d -print -quit)
+          mkdir -p results/caf2021-reference
+          for case in 01_E_AC 15_CE_AC 19_PS_AC; do
+            Rscript models/run_caf2021.R "$root" "$root/initialisation/initialise_CAF2021_Turrialba_${case}.R" "results/caf2021-reference/${case}.rds"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: caf2021-native-reference-results
+          path: |
+            results/caf2021-reference/
+            caf2021-reference/inventory.json
+            caf-source.log
