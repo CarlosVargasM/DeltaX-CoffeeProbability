@@ -18,7 +18,7 @@ def summarize(ee, geometry, year, threshold):
     return bands.reduceRegion(reducer=ee.Reducer.sum(), geometry=geometry, scale=10, maxPixels=10**10)
 
 def estimate_plants(classified_ha, density_per_ha):
-    """La densidad debe ser validada en terreno; no equivale a conteo."""
+    """Usar densidad documentada de la fuente o modelo original; resultado estimado, no conteo directo."""
     import math
     if not all(math.isfinite(v) and v >= 0 for v in (classified_ha, density_per_ha)):
         raise ValueError("Valores inválidos")
