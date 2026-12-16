@@ -1,0 +1,34 @@
+name: Central territorial execution
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/central-territorial.yml']
+permissions:
+  contents: read
+jobs:
+  query:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Query existing central services
+        env:
+          DELTAX_MRV_API: ${{ secrets.DELTAX_MRV_API || vars.DELTAX_MRV_API }}
+          DELTAX_EARTHENGINE_API: ${{ secrets.DELTAX_EARTHENGINE_API || vars.DELTAX_EARTHENGINE_API }}
+        run: |
+          python -m py_compile central_archive.py
+          python central_archive.py --territory SV-05 --ee-source s2_l2 --output private-inputs
+      - name: Report available indicators without exposing raw records
+        run: |
+          python - <<'PY'
+          import json,collections,pathlib
+          for p in pathlib.Path('private-inputs').glob('*.ndjson'):
+              c=collections.Counter()
+              with p.open() as f:
+                  for line in f:
+                      r=json.loads(line)
+                      c[r.get('indicator',r.get('band','unknown'))]+=1
+              print(p.name,dict(c))
+          PY
