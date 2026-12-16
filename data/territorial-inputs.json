@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "country": "SV",
+      "id": "SV-05",
+      "name": "San Carlos Dos",
+      "cultivation": "shade",
+      "reported_area_ha": 490,
+      "pilot_ha": 10,
+      "source": "CarlosVargasM/DeltaX-EarthEngine/site/piloto-san-carlos.csv",
+      "source_blob": "3bf8a45391c8e7909662d151fe1a0f3f053c4cc4",
+      "observations": [
+        {
+          "month": "2025-12",
+          "date": "2025-12-31",
+          "observed_ha": 9.61,
+          "biomass_t": 541.3678843195821,
+          "co2_t": 932.9573206440797
+        },
+        {
+          "month": "2026-01",
+          "date": "2026-01-30",
+          "observed_ha": 9.61,
+          "biomass_t": 532.3740422438573,
+          "co2_t": 917.4579328002472
+        },
+        {
+          "month": "2026-02",
+          "date": "2026-02-24",
+          "observed_ha": 9.61,
+          "biomass_t": 518.6436018817843,
+          "co2_t": 893.7958072429416
+        },
+        {
+          "month": "2026-03",
+          "date": "2026-03-26",
+          "observed_ha": 9.61,
+          "biomass_t": 497.88626896855203,
+          "co2_t": 858.0240035224713
+        },
+        {
+          "month": "2026-04",
+          "date": "2026-04-30",
+          "observed_ha": 8.17,
+          "biomass_t": 408.11676328709876,
+          "co2_t": 703.3212220647669
+        },
+        {
+          "month": "2026-05",
+          "date": "2026-05-20",
+          "observed_ha": 9.61,
+          "biomass_t": 479.130221112088,
+          "co2_t": 825.7010810498316
+        },
+        {
+          "month": "2026-06",
+          "date": "2026-06-29",
+          "observed_ha": 9.61,
+          "biomass_t": 543.0294543399585,
+          "co2_t": 935.8207596458618
+        },
+        {
+          "month": "2026-07",
+          "date": "2026-07-16",
+          "observed_ha": 9.61,
+          "biomass_t": 505.00239142649457,
+          "co2_t": 870.2874545583255
+        },
+        {
+          "month": "2026-08",
+          "date": "2026-08-28",
+          "observed_ha": 9.61,
+          "biomass_t": 501.8880230691917,
+          "co2_t": 864.9203597559069
+        },
+        {
+          "month": "2026-09",
+          "date": "2026-09-17",
+          "observed_ha": 9.61,
+          "biomass_t": 515.7862774256464,
+          "co2_t": 888.8716847635305
+        },
+        {
+          "month": "2026-10",
+          "date": "2026-10-27",
+          "observed_ha": 9.61,
+          "biomass_t": 538.3179155047721,
+          "co2_t": 927.7012077198906
+        },
+        {
+          "month": "2026-11",
+          "date": "2026-11-26",
+          "observed_ha": 9.61,
+          "biomass_t": 545.2682633653442,
+          "co2_t": 939.6789738662764
+        },
+        {
+          "month": "2026-12",
+          "date": "2026-12-01",
+          "observed_ha": 9.61,
+          "biomass_t": 544.3299130178834,
+          "co2_t": 938.0618834341523
+        }
+      ],
+      "coffee_classified_ha": null,
+      "density_per_ha": null,
+      "coffee_height_m": null,
+      "basal_diameter_cm": null,
+      "estimated_count": null,
+      "age_estimate": null
+    }
+  ]
+}
