@@ -1,0 +1,13 @@
+# Native DynACof invocation, no local parameter fitting or weather acquisition.
+args <- commandArgs(trailingOnly=TRUE)
+if(length(args)!=5L) stop("Usage: Rscript models/run_dynacof.R INPUT START END OUTPUT shade|full_sun")
+if(!requireNamespace("DynACof",quietly=TRUE)) stop("Install verified upstream DynACof first")
+root <- normalizePath(args[[1]],mustWork=TRUE)
+if(!args[[5]] %in% c("shade","full_sun")) stop("Unknown cultivation")
+files <- list(Site="1-Site.R",Meteo="2-Meteorology.txt",Soil="3-Soil.R",Coffee="4-Coffee.R",Tree=if(args[[5]]=="shade") "5-Tree.R" else NULL)
+if(!all(file.exists(file.path(root,unlist(files))))) stop("Required site inputs absent: no default site substitution")
+period <- as.POSIXct(args[2:3],tz="UTC")
+if(anyNA(period)||period[1]>=period[2]) stop("Invalid simulation period")
+Sys.setenv(TZ="UTC")
+result <- DynACof::DynACof(WriteIt=FALSE,Period=period,Inpath=paste0(root,"/"),Simulation_Name="DeltaX_uncalibrated",FileName=files)
+saveRDS(list(model="DynACof",version=as.character(utils::packageVersion("DynACof")),locally_validated=FALSE,period=period,output=result),args[[4]])
