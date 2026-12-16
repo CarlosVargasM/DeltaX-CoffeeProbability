@@ -20,8 +20,9 @@ stopifnot(all(c("p","w","calf","calpC","calpT","caltT","n") %in% names(wrapper))
 # Check the actual native argument, not the unexpanded site parameter vector.
 penv <- new.env(parent=environment(run_model))
 p_native <- eval(wrapper$p, envir=penv)
-stopifnot(is.double(p_native),length(p_native)==200L)
-output <- run_model()
+stopifnot(is.double(p_native),length(p_native)==181L)
+# Original set_params reads only 1:181; reserve unused ABI slots without changing model inputs.
+output <- run_model(p=c(p_native, rep(0,19L)))
 stopifnot(is.matrix(output), nrow(output)==NDAYS, ncol(output)==NOUT)
 if(length(outputNames)==ncol(output)) colnames(output)<-outputNames
 saveRDS(list(model="CAF2021",version="1.1",site_initialisation=basename(init),
