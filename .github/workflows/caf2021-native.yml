@@ -2,7 +2,7 @@ name: CAF2021 native reference execution
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/caf2021-native.yml']
+    paths: ['.github/workflows/caf2021-native.yml', 'models/run_caf2021.R']
   workflow_dispatch:
 permissions:
   contents: read
