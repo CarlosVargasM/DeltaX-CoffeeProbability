@@ -18,3 +18,9 @@ Terminal independiente para detectar superficies de café, consultar su evoluci�
 La superficie por umbral es una clasificación del modelo, no un inventario de plantas. La suma de probabilidad por área no representa fracción física de cultivo medida. No se extrapola a zonas sin cobertura. No se crean registros ficticios.
 
 Estado: inicialización; integración central, validación territorial y publicación de resultados reales por completar. Descargas pausadas.
+
+## Demostración comparativa autorizada (2026-12-16)
+- San Carlos Dos (SV-05, El Salvador): café bajo sombra; distinguir cafetos de árboles de sombra. Representar cafetos y dosel superior como clases independientes; no convertir máximos de árboles de sombra en conteo de cafetos.
+- Segundo piloto: cooperativa con plantación de café a pleno sol, por seleccionar exclusivamente con evidencia documentada de ausencia de sombra en el área del ensayo. No asumir que una cooperativa o parcela cumple esta condición sin verificación. No inventar geometría ni resultados.
+- Objetivo de ambos pilotos: identificación, conteo y representación tridimensional de cafetos/cafetales, diferenciando detección individual comprobada de estimación por superficie y densidad validada. Registrar incertidumbre y limitaciones de observación bajo dosel; no inventar plantas ocultas.
+- Son pilotos de demostración, no reducen el alcance general de cuatro países. Independiente de TreeIntelligence (árboles generales de tres parques de Panamá). Datos comunes únicamente por los archivos centrales autorizados, sin reactivar descargas pausadas por este cambio.
