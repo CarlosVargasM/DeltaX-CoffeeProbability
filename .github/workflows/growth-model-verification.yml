@@ -1,0 +1,30 @@
+name: Coffee growth model functional verification
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/growth-model-verification.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify original equations
+        run: python -m unittest -v test_growth_logistic
+      - name: Verify Python adapters compile
+        run: python -m py_compile growth_logistic.py growth_stages.py models/probe_references.py
+      - name: Verify reference catalogue access
+        run: python models/probe_references.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coffee-growth-reference-inventory
+          path: growth-reference-inventory.json
+          if-no-files-found: warn
