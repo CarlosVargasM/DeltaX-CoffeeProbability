@@ -24,8 +24,8 @@ def main():
     p.add_argument("--ee-source",action="append",default=[])
     a=p.parse_args()
     a.output.mkdir(parents=True,exist_ok=True)
-    sources=[("mrv",os.environ.get("DELTAX_MRV_API") or (os.environ["DELTAX_ARCHIVE_GATEWAY"].rstrip("/")+"/mrv" if os.environ.get("DELTAX_ARCHIVE_GATEWAY") else None),{})]
-    sources += [("ee-"+s,os.environ.get("DELTAX_EARTHENGINE_API") or (os.environ["DELTAX_ARCHIVE_GATEWAY"].rstrip("/")+"/earthengine" if os.environ.get("DELTAX_ARCHIVE_GATEWAY") else None),{"source":s}) for s in a.ee_source]
+    sources=[("mrv",os.environ.get("DELTAX_MRV_API"),{})]
+    sources += [("ee-"+s,os.environ.get("DELTAX_EARTHENGINE_API"),{"source":s}) for s in a.ee_source]
     report={}
     for name,base,filters in sources:
         target=a.output/(name+".ndjson")
