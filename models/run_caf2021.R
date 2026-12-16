@@ -7,6 +7,7 @@ out <- file.path(normalizePath(dirname(args[3]),mustWork=TRUE),basename(args[3])
 setwd(root)
 source(init)
 cat("CAF_INPUT_DIMENSIONS", "params",length(params),"weather",paste(dim(matrix_weather),collapse="x"),"fert",paste(dim(calendar_fert),collapse="x"),"prunC",paste(dim(calendar_prunC),collapse="x"),"prunT",paste(dim(calendar_prunT),collapse="x"),"thinT",paste(dim(calendar_thinT),collapse="x"),"NDAYS",NDAYS,"\n")
+cat("CAF_RUN_MODEL_SOURCE\n",paste(deparse(body(run_model)),collapse="\n"),"\n")
 # Original Fortran fixed dimensions. Reject unsafe input rather than truncate.
 stopifnot(length(params)==200L, identical(dim(matrix_weather),c(10000L,8L)),
           length(NDAYS)==1L, NDAYS>=1L, NDAYS<=nrow(matrix_weather),
