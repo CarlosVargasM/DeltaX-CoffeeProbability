@@ -1,6 +1,6 @@
-"""Funciones para integración exclusiva en DeltaX-EarthEngine; sin ejecución automática."""
+"""Funciones para integración exclusiva en DeltaX-EarthEngine; sin ejecución automática; producto derivado FDP independiente de las descargas satelitales originales."""
 ASSET = "projects/forestdatapartnership/assets/coffee/model_2026a"
-YEARS = range(2018, 2025)
+YEARS = (2018, 2020, 2022, 2024)
 ATTRIBUTION = "Produced by Google for the Forest Data Partnership"
 
 def summarize(ee, geometry, year, threshold):
