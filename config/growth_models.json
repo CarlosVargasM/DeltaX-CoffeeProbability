@@ -5,7 +5,7 @@
       "name": "San Carlos Dos",
       "country": "SV",
       "cultivation": "shade",
-      "canonical_id": null
+      "canonical_id": "SV-05"
     },
     {
       "name": null,
@@ -29,9 +29,16 @@
       "priority": 2,
       "source": "https://doi.org/10.5281/zenodo.5862195",
       "purpose": "Crecimiento y sombra",
-      "status": "upstream_catalogue_verified_native_execution_pending",
+      "status": "native_reference_execution_passed",
       "version": "1.1",
-      "reference_checksum": "md5:38e84463cbab549308e1f4ac64888c68"
+      "reference_checksum": "md5:38e84463cbab549308e1f4ac64888c68",
+      "test_run": 49883871392,
+      "reference_results": {
+        "cases": 3,
+        "days_per_case": 6357,
+        "variables": 172,
+        "finite_values": 3280212
+      }
     },
     {
       "id": "embrapa_2025",
