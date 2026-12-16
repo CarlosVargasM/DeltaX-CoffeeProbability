@@ -19,3 +19,7 @@ Estado: abierto hasta finalizar la implementación funcional. Revisar el sábado
 | Todos | Fuentes satelitales solo archivos centrales; descargas pausadas no se reactivan | Instrucción del usuario | No modifica MRV, EarthEngine ni otros proyectos. |
 
 No se establecen topes artificiales de superficie, número de individuos, duración de simulación, resolución, memoria o fotogramas. Los límites efectivos de dependencias, datos y plataforma deben medirse y anotarse tras las pruebas. Este registro debe completarse con restricciones realmente presentes en código, su procedencia, efecto y opción de corrección antes de declarar terminada la implementación.
+
+## Restricciones originales confirmadas en el código CAF2021 v1.1
+- Fortran y R: matriz meteorológica de 10.000 días por 8 columnas (aprox. 27,4 años), 200 parámetros y calendarios de 100 entradas por tipo de manejo; poda y raleo de árboles: 3 especies × 100 entradas × 3 campos. Son dimensiones fijas de la versión original, no límites solicitados por DeltaX. El adaptador comprueba esas dimensiones para evitar acceso fuera de memoria o truncamiento. Ampliarlas exige modificar y probar conjuntamente R y Fortran; no se ha cambiado el núcleo científico.
+- Las tres ejecuciones originales Turrialba se realizan en procesos R separados con los datos y parámetros publicados, sin calibración local ni sustitución de observaciones. No representan resultados de las cooperativas de El Salvador.
