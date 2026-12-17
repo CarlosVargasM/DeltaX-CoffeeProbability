@@ -1,0 +1,42 @@
+name: SV05 authorized scientific reference inputs
+on:
+  push:
+    paths:
+      - '.github/workflows/sv05-authorized-science.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  apply-logistic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply published logistic equations to measured Salvadoran coffee reference dimensions
+        run: |
+          mkdir -p evidence
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from growth_logistic import estimate
+          inputs=json.loads(Path("data/sv05-authorized-scientific-inputs.json").read_text())
+          source=inputs["sources"]["ues_2020"]
+          rows=[]
+          for r in source["rows"]:
+              height=estimate(height_m=r["height_m"],cultivation="shade",pruning_status="unknown")
+              shoot=estimate(height_m=r["shoot_height_m"],basal_diameter_cm=r["shoot_basal_diameter_cm"],cultivation="shade",pruning_status="unknown")
+              rows.append({"farm":r["farm"],"sample_n":r["n"],"measured_farm_mean_height_m":r["height_m"],"whole_plant_size_equivalent":height,"shoot_size_equivalent_only":shoot,"stump_diameter_not_used":r["stump_diameter_15cm_cm"]})
+          assert sum(r["sample_n"] for r in rows)==72
+          assert all(not r["whole_plant_size_equivalent"]["chronological_age_confirmed"] for r in rows)
+          result={"model":"logistic_cr_2024","target":"SV-05","reference_scope":"Comasagua, La Libertad; not measured in SV-05 or Cacahuatique","input_level":"published farm means; no individual ages or inventory","results":rows,"regional_context":inputs["sources"]["procafe_ues"],"sv05_territorial_age_years":None,"sv05_status":"regional input context available; direct dimensions or defensible regional transfer evidence not yet recovered","inb_access":inputs["sources"]["inb"]["individual_records_status"]}
+          Path("evidence/logistic-authorized-reference.json").write_text(json.dumps(result,indent=2,ensure_ascii=False,allow_nan=False))
+          print("LOGISTIC_REFERENCE",json.dumps([{"farm":r["farm"],"height_m":r["measured_farm_mean_height_m"],"whole_plant_min_weeks":r["whole_plant_size_equivalent"]["age_min_weeks"],"whole_plant_max_weeks":r["whole_plant_size_equivalent"]["age_max_weeks"],"shoot_min_weeks":r["shoot_size_equivalent_only"]["age_min_weeks"],"shoot_max_weeks":r["shoot_size_equivalent_only"]["age_max_weeks"]} for r in rows],allow_nan=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sv05-authorized-logistic-reference
+          path: evidence/
