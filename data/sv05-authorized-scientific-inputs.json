@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "authorized_scope": "Four scientific sources authorized 2026-12-17; no new satellite acquisition; separate national, regional and cooperative measurements",
+  "target": "SV-05",
+  "sources": {
+    "inb": {
+      "url": "https://simacc.ambiente.gob.sv/storage/ecosistema_documentos/1/WjvY6Ap5pMKIwQAX3lqEwPLvs2Gs4thhOBIbmVET.pdf",
+      "period": "2017–2018",
+      "pages": [
+        230,
+        231,
+        390,
+        411
+      ],
+      "scope": "national and departmental",
+      "morazan_shade_coffee_ha": 7349.54,
+      "tree_density_dap_ge_10_cm_per_ha": 257,
+      "tree_density_dap_ge_2_cm_per_ha": 1398,
+      "coffee_table": "bosques_umcbs",
+      "coffee_fields": {
+        "altura": "m",
+        "dab": "cm",
+        "forma": "pruning/plant form",
+        "estado": "living/dead",
+        "parcela_id": "parcel join",
+        "numero": "plant identifier",
+        "hijo_M_altura": "cm",
+        "hijo_N_altura": "cm"
+      },
+      "individual_records_status": "public access not yet established; dictionary is not measurement records"
+    },
+    "cacahuatique_2026": {
+      "url": "https://ojs.brazilianjournals.com.br/ojs/index.php/BJAER/article/view/89801",
+      "doi": "10.34188/bjaerv9n4-064",
+      "scope": "Cacahuatique, Ciudad Barrios",
+      "coffee_elevation_m": [
+        800,
+        1660
+      ],
+      "cultivation": "shade",
+      "access": "abstract verified; full PDF not retrieved"
+    },
+    "procafe_ues": {
+      "url": "https://repositorio.ues.edu.sv/bitstreams/102881de-9dd1-4e41-92f3-f5b8fd4edafe/download",
+      "year": 2004,
+      "sample_period": "2000–2003",
+      "scope": "Cacahuatique regional samples",
+      "regional_samples": 15,
+      "regional_soil_types": [
+        "Latosoles Arcillo Rojizos",
+        "Litosoles"
+      ],
+      "shade_types_percent": {
+        "ingas": 87.5,
+        "ingas_with_native_trees": 12.5
+      },
+      "coffee_pruning_percent": {
+        "selective": 81.25,
+        "recepa_multiple_verticals": 18.75
+      },
+      "pages": [
+        36,
+        72
+      ],
+      "note": "Historical survey; percentages refer to surveyed management categories, not species composition or present SV-05."
+    },
+    "ues_2020": {
+      "url": "https://www.agronomia.ues.edu.sv/agrociencia/index.php/agrociencia/article/download/97/115",
+      "doi": "10.5281/zenodo.10709162",
+      "page": 12,
+      "table": 2,
+      "period": "2018–2020",
+      "scope": "Comasagua, La Libertad; separate comparison region",
+      "n": 72,
+      "rows": [
+        {
+          "farm": "San Antonio",
+          "n": 26,
+          "height_m": 2.16,
+          "stump_diameter_15cm_cm": 6.2,
+          "shoot_height_m": 1.28,
+          "shoot_basal_diameter_cm": 2.21
+        },
+        {
+          "farm": "Germania",
+          "n": 28,
+          "height_m": 1.63,
+          "stump_diameter_15cm_cm": 6.6,
+          "shoot_height_m": 1.32,
+          "shoot_basal_diameter_cm": 2.87
+        },
+        {
+          "farm": "Las Nubes",
+          "n": 12,
+          "height_m": 2.25,
+          "stump_diameter_15cm_cm": 6,
+          "shoot_height_m": 1.21,
+          "shoot_basal_diameter_cm": 1.89
+        },
+        {
+          "farm": "El Faro",
+          "n": 6,
+          "height_m": 2.57,
+          "stump_diameter_15cm_cm": 4.9,
+          "shoot_height_m": 1.21,
+          "shoot_basal_diameter_cm": 1.91
+        }
+      ],
+      "note": "Farm means, not individual rows. Do not pair stump diameter at 15 cm with young coffee basal diameter; shoot dimensions describe regrowth, not plant establishment."
+    }
+  }
+}
