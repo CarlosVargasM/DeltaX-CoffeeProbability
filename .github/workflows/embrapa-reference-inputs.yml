@@ -1,0 +1,60 @@
+name: Embrapa original reference inputs
+on:
+  push:
+    paths:
+      - '.github/workflows/embrapa-reference-inputs.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recover and verify published scientific reference inputs
+        run: |
+          mkdir -p evidence/embrapa/original
+          python - <<'PY'
+          import urllib.request, urllib.parse, json, hashlib, re, concurrent.futures
+          from pathlib import Path
+          p=Path("evidence/embrapa")
+          host="https://redape.dados.embrapa.br"
+          url=host+"/api/datasets/:persistentId/?"+urllib.parse.urlencode({"persistentId":"doi:10.48432/4HRRJQ"})
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"DeltaX scientific reproducibility"}),timeout=120) as r: return r.read()
+          meta=json.loads(get(url))
+          (p/"metadata.json").write_text(json.dumps(meta,indent=2,ensure_ascii=False))
+          files=meta["data"]["latestVersion"]["files"]
+          selected=[f["dataFile"] for f in files if not f.get("restricted") and re.match(r"^(08-|09-|10-|12-|13-|14-|15-|16-|hls_fs_lvl)",f["dataFile"]["filename"])]
+          assert len([f for f in selected if f["filename"].startswith("hls_fs_lvl")])==4
+          def download(f):
+              name=f["filename"]
+              assert Path(name).name==name
+              # Request original bytes first, then standard representation; accept only published checksum.
+              errors=[]
+              for q in ("?format=original",""):
+                  try:
+                      raw=get(host+"/api/access/datafile/"+str(f["id"])+q)
+                      digest=hashlib.new(f["checksum"]["type"].lower().replace("-",""),raw).hexdigest()
+                      if digest.lower()!=f["checksum"]["value"].lower(): raise ValueError("checksum mismatch "+digest)
+                      (p/"original"/name).write_bytes(raw)
+                      return {"name":name,"id":f["id"],"bytes":len(raw),"checksum":digest}
+                  except Exception as e: errors.append(str(e))
+              raise RuntimeError(name+": "+"; ".join(errors))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              inventory=list(pool.map(download,selected))
+          (p/"verified-inputs.json").write_text(json.dumps(inventory,indent=2))
+          for x in inventory: print(x)
+          for f in sorted((p/"original").glob("08-*.R")):
+              print("===== ORIGINAL SCRIPT "+f.name+" =====")
+              print(f.read_text(encoding="utf-8",errors="replace"))
+          for f in sorted((p/"original").glob("hls_fs_lvl*.tab")):
+              with f.open(encoding="utf-8",errors="replace") as h: print("TABLE",f.name,"HEADER",h.readline()[:12000])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: embrapa-reference-inputs
+          path: evidence/embrapa/
