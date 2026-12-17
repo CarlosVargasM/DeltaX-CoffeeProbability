@@ -1,0 +1,604 @@
+{
+  "territory": "SV-05",
+  "location": "San Carlos Dos, Osicala, Morazan",
+  "scope": "Canonical reference point El Tablon, not cooperative-wide average or measured on-site",
+  "execution_run": 50120050451,
+  "weather": {
+    "source": "NASA POWER AG daily LST",
+    "scope": "Canonical MRV SV-05 reference Caserio El Tablon, 1425 m; one scenario point, not ownership boundary or 490-ha average",
+    "master": "CarlosVargasM/DeltaX-MRV/engine/DeltaX-Master-Geometries.json blob ecf0baf69bc3e9555c779d7dd294b67f8ec73a17",
+    "coordinates": [
+      -88.198333,
+      13.77175
+    ],
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CRH2M%2CWS2M%2CPS%2CALLSKY_SFC_SW_DWN%2CGWETROOT&community=AG&latitude=13.77175&longitude=-88.198333&start=20250101&end=20260430&format=JSON&time-standard=LST",
+    "period": [
+      "2025-01-01",
+      "2026-04-30"
+    ],
+    "expected_days": 485,
+    "variables": {
+      "T2M": {
+        "valid_days": 485,
+        "unit": "C",
+        "mean": 23.16719587628866,
+        "min": 15.75,
+        "max": 27.56,
+        "sum": null
+      },
+      "T2M_MAX": {
+        "valid_days": 485,
+        "unit": "C",
+        "mean": 29.456226804123713,
+        "min": 20.95,
+        "max": 35.89,
+        "sum": null
+      },
+      "T2M_MIN": {
+        "valid_days": 485,
+        "unit": "C",
+        "mean": 18.31055670103093,
+        "min": 10.02,
+        "max": 22.08,
+        "sum": null
+      },
+      "PRECTOTCORR": {
+        "valid_days": 485,
+        "unit": "mm/day",
+        "mean": 2.9836288659793815,
+        "min": 0,
+        "max": 101.68,
+        "sum": 1447.06
+      },
+      "RH2M": {
+        "valid_days": 485,
+        "unit": "%",
+        "mean": 72.80764948453609,
+        "min": 44.1,
+        "max": 93.71,
+        "sum": null
+      },
+      "WS2M": {
+        "valid_days": 485,
+        "unit": "m/s",
+        "mean": 1.9057113402061856,
+        "min": 0.54,
+        "max": 5.8,
+        "sum": null
+      },
+      "PS": {
+        "valid_days": 485,
+        "unit": "kPa",
+        "mean": 91.10237113402061,
+        "min": 90.76,
+        "max": 91.59,
+        "sum": null
+      },
+      "ALLSKY_SFC_SW_DWN": {
+        "valid_days": 485,
+        "unit": "MJ/m^2/day",
+        "mean": 21.09534020618557,
+        "min": 9.69,
+        "max": 28.12,
+        "sum": null
+      },
+      "GWETROOT": {
+        "valid_days": 485,
+        "unit": "1",
+        "mean": 0.49583505154639174,
+        "min": 0.37,
+        "max": 0.7,
+        "sum": null
+      }
+    },
+    "complete": true
+  },
+  "soil": {
+    "sand": [
+      {
+        "property": "sand",
+        "depth_cm": "0-5",
+        "unit": "%",
+        "value": 25.1,
+        "raw": 251,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "sand_0-5cm_mean"
+      },
+      {
+        "property": "sand",
+        "depth_cm": "5-15",
+        "unit": "%",
+        "value": 24.3,
+        "raw": 243,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "sand_5-15cm_mean"
+      },
+      {
+        "property": "sand",
+        "depth_cm": "15-30",
+        "unit": "%",
+        "value": 22,
+        "raw": 220,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "sand_15-30cm_mean"
+      },
+      {
+        "property": "sand",
+        "depth_cm": "30-60",
+        "unit": "%",
+        "value": 22.3,
+        "raw": 223,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "sand_30-60cm_mean"
+      },
+      {
+        "property": "sand",
+        "depth_cm": "60-100",
+        "unit": "%",
+        "value": 23.9,
+        "raw": 239,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "sand_60-100cm_mean"
+      },
+      {
+        "property": "sand",
+        "depth_cm": "100-200",
+        "unit": "%",
+        "value": 27.1,
+        "raw": 271,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsand.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=sand_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "sand_100-200cm_mean"
+      }
+    ],
+    "phh2o": [
+      {
+        "property": "phh2o",
+        "depth_cm": "0-5",
+        "unit": "pH",
+        "value": 6.1,
+        "raw": 61,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "phh2o_0-5cm_mean"
+      },
+      {
+        "property": "phh2o",
+        "depth_cm": "5-15",
+        "unit": "pH",
+        "value": 6.1,
+        "raw": 61,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "phh2o_5-15cm_mean"
+      },
+      {
+        "property": "phh2o",
+        "depth_cm": "15-30",
+        "unit": "pH",
+        "value": 6.1,
+        "raw": 61,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "phh2o_15-30cm_mean"
+      },
+      {
+        "property": "phh2o",
+        "depth_cm": "30-60",
+        "unit": "pH",
+        "value": 6.1,
+        "raw": 61,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "phh2o_30-60cm_mean"
+      },
+      {
+        "property": "phh2o",
+        "depth_cm": "60-100",
+        "unit": "pH",
+        "value": 6.2,
+        "raw": 62,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "phh2o_60-100cm_mean"
+      },
+      {
+        "property": "phh2o",
+        "depth_cm": "100-200",
+        "unit": "pH",
+        "value": 6.3,
+        "raw": 63,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fphh2o.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=phh2o_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "phh2o_100-200cm_mean"
+      }
+    ],
+    "clay": [
+      {
+        "property": "clay",
+        "depth_cm": "0-5",
+        "unit": "%",
+        "value": 36.8,
+        "raw": 368,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "clay_0-5cm_mean"
+      },
+      {
+        "property": "clay",
+        "depth_cm": "5-15",
+        "unit": "%",
+        "value": 38.4,
+        "raw": 384,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "clay_5-15cm_mean"
+      },
+      {
+        "property": "clay",
+        "depth_cm": "15-30",
+        "unit": "%",
+        "value": 41.5,
+        "raw": 415,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "clay_15-30cm_mean"
+      },
+      {
+        "property": "clay",
+        "depth_cm": "30-60",
+        "unit": "%",
+        "value": 41,
+        "raw": 410,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "clay_30-60cm_mean"
+      },
+      {
+        "property": "clay",
+        "depth_cm": "60-100",
+        "unit": "%",
+        "value": 39.9,
+        "raw": 399,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "clay_60-100cm_mean"
+      },
+      {
+        "property": "clay",
+        "depth_cm": "100-200",
+        "unit": "%",
+        "value": 34.8,
+        "raw": 348,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fclay.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=clay_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "clay_100-200cm_mean"
+      }
+    ],
+    "bdod": [
+      {
+        "property": "bdod",
+        "depth_cm": "0-5",
+        "unit": "kg/dm3",
+        "value": 1.09,
+        "raw": 109,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fbdod.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=bdod_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "bdod_0-5cm_mean"
+      },
+      {
+        "property": "bdod",
+        "depth_cm": "5-15",
+        "unit": "kg/dm3",
+        "value": 1.11,
+        "raw": 111,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fbdod.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=bdod_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "bdod_5-15cm_mean"
+      },
+      {
+        "property": "bdod",
+        "depth_cm": "15-30",
+        "unit": "kg/dm3",
+        "value": 1.16,
+        "raw": 116,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fbdod.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=bdod_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "bdod_15-30cm_mean"
+      },
+      {
+        "property": "bdod",
+        "depth_cm": "30-60",
+        "unit": "kg/dm3",
+        "value": 1.18,
+        "raw": 118,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fbdod.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=bdod_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "bdod_30-60cm_mean"
+      },
+      {
+        "property": "bdod",
+        "depth_cm": "60-100",
+        "unit": "kg/dm3",
+        "value": 1.17,
+        "raw": 117,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fbdod.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=bdod_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "bdod_60-100cm_mean"
+      },
+      {
+        "property": "bdod",
+        "depth_cm": "100-200",
+        "unit": "kg/dm3",
+        "value": 1.18,
+        "raw": 118,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fbdod.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=bdod_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "bdod_100-200cm_mean"
+      }
+    ],
+    "wv0033": [
+      {
+        "property": "wv0033",
+        "depth_cm": "0-5",
+        "unit": "vol%",
+        "value": 34,
+        "raw": 340,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv0033.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv0033_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv0033_0-5cm_mean"
+      },
+      {
+        "property": "wv0033",
+        "depth_cm": "5-15",
+        "unit": "vol%",
+        "value": 33.1,
+        "raw": 331,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv0033.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv0033_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv0033_5-15cm_mean"
+      },
+      {
+        "property": "wv0033",
+        "depth_cm": "15-30",
+        "unit": "vol%",
+        "value": 32.9,
+        "raw": 329,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv0033.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv0033_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv0033_15-30cm_mean"
+      },
+      {
+        "property": "wv0033",
+        "depth_cm": "30-60",
+        "unit": "vol%",
+        "value": 32.8,
+        "raw": 328,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv0033.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv0033_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv0033_30-60cm_mean"
+      },
+      {
+        "property": "wv0033",
+        "depth_cm": "60-100",
+        "unit": "vol%",
+        "value": 32.3,
+        "raw": 323,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv0033.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv0033_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv0033_60-100cm_mean"
+      },
+      {
+        "property": "wv0033",
+        "depth_cm": "100-200",
+        "unit": "vol%",
+        "value": 33.2,
+        "raw": 332,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv0033.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv0033_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv0033_100-200cm_mean"
+      }
+    ],
+    "wv1500": [
+      {
+        "property": "wv1500",
+        "depth_cm": "0-5",
+        "unit": "vol%",
+        "value": 23.5,
+        "raw": 235,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv1500.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv1500_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv1500_0-5cm_mean"
+      },
+      {
+        "property": "wv1500",
+        "depth_cm": "5-15",
+        "unit": "vol%",
+        "value": 24.4,
+        "raw": 244,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv1500.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv1500_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv1500_5-15cm_mean"
+      },
+      {
+        "property": "wv1500",
+        "depth_cm": "15-30",
+        "unit": "vol%",
+        "value": 25.9,
+        "raw": 259,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv1500.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv1500_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv1500_15-30cm_mean"
+      },
+      {
+        "property": "wv1500",
+        "depth_cm": "30-60",
+        "unit": "vol%",
+        "value": 27.7,
+        "raw": 277,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv1500.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv1500_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv1500_30-60cm_mean"
+      },
+      {
+        "property": "wv1500",
+        "depth_cm": "60-100",
+        "unit": "vol%",
+        "value": 25.9,
+        "raw": 259,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv1500.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv1500_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv1500_60-100cm_mean"
+      },
+      {
+        "property": "wv1500",
+        "depth_cm": "100-200",
+        "unit": "vol%",
+        "value": 24.2,
+        "raw": 242,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fwv1500.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=wv1500_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "wv1500_100-200cm_mean"
+      }
+    ],
+    "soc": [
+      {
+        "property": "soc",
+        "depth_cm": "0-5",
+        "unit": "g/kg",
+        "value": 68,
+        "raw": 680,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "soc_0-5cm_mean"
+      },
+      {
+        "property": "soc",
+        "depth_cm": "5-15",
+        "unit": "g/kg",
+        "value": 48.3,
+        "raw": 483,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "soc_5-15cm_mean"
+      },
+      {
+        "property": "soc",
+        "depth_cm": "15-30",
+        "unit": "g/kg",
+        "value": 29.5,
+        "raw": 295,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "soc_15-30cm_mean"
+      },
+      {
+        "property": "soc",
+        "depth_cm": "30-60",
+        "unit": "g/kg",
+        "value": 37.5,
+        "raw": 375,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "soc_30-60cm_mean"
+      },
+      {
+        "property": "soc",
+        "depth_cm": "60-100",
+        "unit": "g/kg",
+        "value": 39.9,
+        "raw": 399,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "soc_60-100cm_mean"
+      },
+      {
+        "property": "soc",
+        "depth_cm": "100-200",
+        "unit": "g/kg",
+        "value": 38.6,
+        "raw": 386,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsoc.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=soc_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "soc_100-200cm_mean"
+      }
+    ],
+    "silt": [
+      {
+        "property": "silt",
+        "depth_cm": "0-5",
+        "unit": "%",
+        "value": 38.1,
+        "raw": 381,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "silt_0-5cm_mean"
+      },
+      {
+        "property": "silt",
+        "depth_cm": "5-15",
+        "unit": "%",
+        "value": 37.3,
+        "raw": 373,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "silt_5-15cm_mean"
+      },
+      {
+        "property": "silt",
+        "depth_cm": "15-30",
+        "unit": "%",
+        "value": 36.5,
+        "raw": 365,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "silt_15-30cm_mean"
+      },
+      {
+        "property": "silt",
+        "depth_cm": "30-60",
+        "unit": "%",
+        "value": 36.6,
+        "raw": 366,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "silt_30-60cm_mean"
+      },
+      {
+        "property": "silt",
+        "depth_cm": "60-100",
+        "unit": "%",
+        "value": 36.1,
+        "raw": 361,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "silt_60-100cm_mean"
+      },
+      {
+        "property": "silt",
+        "depth_cm": "100-200",
+        "unit": "%",
+        "value": 38.1,
+        "raw": 381,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fsilt.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=silt_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "silt_100-200cm_mean"
+      }
+    ],
+    "cfvo": [
+      {
+        "property": "cfvo",
+        "depth_cm": "0-5",
+        "unit": "vol%",
+        "value": 13,
+        "raw": 130,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fcfvo.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=cfvo_0-5cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "cfvo_0-5cm_mean"
+      },
+      {
+        "property": "cfvo",
+        "depth_cm": "5-15",
+        "unit": "vol%",
+        "value": 14.6,
+        "raw": 146,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fcfvo.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=cfvo_5-15cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "cfvo_5-15cm_mean"
+      },
+      {
+        "property": "cfvo",
+        "depth_cm": "15-30",
+        "unit": "vol%",
+        "value": 14.1,
+        "raw": 141,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fcfvo.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=cfvo_15-30cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "cfvo_15-30cm_mean"
+      },
+      {
+        "property": "cfvo",
+        "depth_cm": "30-60",
+        "unit": "vol%",
+        "value": 15.8,
+        "raw": 158,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fcfvo.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=cfvo_30-60cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "cfvo_30-60cm_mean"
+      },
+      {
+        "property": "cfvo",
+        "depth_cm": "60-100",
+        "unit": "vol%",
+        "value": 16.5,
+        "raw": 165,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fcfvo.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=cfvo_60-100cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "cfvo_60-100cm_mean"
+      },
+      {
+        "property": "cfvo",
+        "depth_cm": "100-200",
+        "unit": "vol%",
+        "value": 17,
+        "raw": 170,
+        "url": "https://maps.isric.org/mapserv?map=%2Fmap%2Fcfvo.map&SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=cfvo_100-200cm_mean&FORMAT=image%2Ftiff&SUBSET=long%28-88.203333%2C-88.19333300000001%29&SUBSET=lat%2813.76675%2C13.776750000000002%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326",
+        "layer": "cfvo_100-200cm_mean"
+      }
+    ]
+  },
+  "soil_status": "complete",
+  "source_notes": "NASA POWER regional gridded estimates; SoilGrids modeled 250m point predictions; not direct field measurements. No satellite images downloaded."
+}
