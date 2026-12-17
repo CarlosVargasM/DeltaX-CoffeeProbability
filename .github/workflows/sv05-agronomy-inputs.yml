@@ -1,0 +1,43 @@
+name: SV05 agronomy inputs
+on:
+  push:
+    paths: ['.github/workflows/sv05-agronomy-inputs.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  weather:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python models/recover_sv05_agronomy.py weather
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sv05-weather-daily
+          path: evidence/
+  soil:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        prop: [bdod, sand, silt, clay, soc, phh2o, cfvo, wv0033, wv1500]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install rasterio
+      - run: python models/recover_sv05_agronomy.py ${{ matrix.prop }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sv05-soil-${{ matrix.prop }}
+          path: evidence/
