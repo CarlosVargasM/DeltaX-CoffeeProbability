@@ -12,7 +12,7 @@ porosity<-1-sum(val("bdod")*depth)/sum(depth)/2.65
 stopifnot(all(fc>wp),porosity>max(val("wv0033")/100))
 p<-file.path(out,"inputs");dir.create(p,showWarnings=FALSE)
 write.table(data.frame(Date=d$date,Tair=d$T2M,Tmax=d$T2M_MAX,Tmin=d$T2M_MIN,Rain=d$PRECTOTCORR,RH=d$RH2M,RAD=d$ALLSKY_SFC_SW_DWN,WindSpeed=d$WS2M,Pressure=d$PS*10),file.path(p,"2-Meteorology.txt"),sep="\t",row.names=FALSE,quote=FALSE)
-writeLines('site <- function(){ x<-DynACof::site(); x$Location<-"SV-05 reference"; x$Start_Date<-"2025/01/01"; x$Latitude<-13.77175; x$Longitude<--88.198333; x$Elevation<-1425; x }',file.path(p,"1-Site.R"))
+writeLines('site <- function(){ x<-DynACof::site(); x$Location<-"SV-05 reference"; x$Start_Date<-"2025/01/01"; x$Latitude<-13.77175; x$Longitude<--88.198333; x$Elevation<-1425; x$CO2<-400; x }',file.path(p,"1-Site.R"))
 writeLines(sprintf('soil <- function(){ x<-DynACof::soil(); x$TotalDepth<-2; x$Wm1<-%.12f; x$Wm2<-%.12f; x$Wm3<-%.12f; x$Wf1<-%.12f; x$Wf2<-%.12f; x$Wf3<-%.12f; x$EWMtot<-%.12f; x$PoreFrac<-%.12f; x }',wp[1],wp[2],wp[3],fc[1],fc[2],fc[3],sum(fc-wp),porosity),file.path(p,"3-Soil.R"))
 # Model original Caturra/Erythrina scenario, not a claimed SV05 cultivar/species inventory.
 # Set simulation age interval 1-2 to avoid default seq(1,41,length.out=2) across two calendar years.
@@ -26,6 +26,6 @@ v<-c("GPP","NPP","LAI","W_tot","LAI_Tree","Stocking_Tree","Harvest_Fruit","Harve
 metrics<-lapply(intersect(v,names(x)),function(k){z<-x[[k]];stopifnot(all(is.finite(z)));list(variable=k,min=min(z),max=max(z),mean=mean(z),last=tail(z,1))})
 write.csv(data.frame(date=d$date,x,check.names=FALSE),file.path(out,"daily.csv"),row.names=FALSE)
 saveRDS(res,file.path(out,"native.rds"))
-report<-list(model="DynACof 1.5.1",scope="SV05 regional weather and reference soil; original Aquiares Caturra/Erythrina physiology and management as explicit scenario; plant reference height 2.16m; not local inventory",days=nrow(x),variables=ncol(x),weather=basename(weather),soil=list(depth_m=2,layers_mm=c(300,700,1000),field_capacity_mm=fc,wilting_point_mm=wp,porosity=porosity),metrics=metrics)
+report<-list(model="DynACof 1.5.1",scope="SV05 regional weather and reference soil; original Aquiares Caturra/Erythrina physiology and management as explicit scenario; CO2=400 ppm from original CAF2021 CO2A parameter, not local measurement; plant reference height 2.16m; not local inventory",days=nrow(x),variables=ncol(x),weather=basename(weather),soil=list(depth_m=2,layers_mm=c(300,700,1000),field_capacity_mm=fc,wilting_point_mm=wp,porosity=porosity),metrics=metrics)
 jsonlite::write_json(report,file.path(out,"summary.json"),auto_unbox=TRUE,pretty=TRUE,digits=12)
 cat("SV05_DYNACOF ",jsonlite::toJSON(report,auto_unbox=TRUE,digits=12),"\n",sep="")
