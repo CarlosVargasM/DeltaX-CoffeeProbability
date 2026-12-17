@@ -1,0 +1,61 @@
+name: SV05 agronomic model reference comparison
+on:
+  push:
+    paths: ['.github/workflows/sv05-agronomic-reference.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49883871392
+          name: caf2021-native-reference-results
+          path: archives/caf
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 50071606962
+          name: dynacof-native-reference
+          path: archives/dynacof
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Summarize original numerical simulations without site substitution
+        shell: Rscript {0}
+        run: |
+          dir.create("evidence",showWarnings=FALSE)
+          files <- list.files("archives/caf",pattern="[.]rds$",recursive=TRUE,full.names=TRUE)
+          stopifnot(length(files)==3)
+          allrows <- list()
+          for(f in files){
+            d <- readRDS(f); x <- d$output
+            stopifnot(nrow(x)==6357,ncol(x)==172,all(is.finite(x)))
+            nm <- colnames(x); if(is.null(nm)) nm <- paste0("column_",seq_len(ncol(x)))
+            un <- as.character(d$units); if(length(un)!=ncol(x)) un <- rep(NA_character_,ncol(x))
+            tab <- data.frame(model="CAF2021",case=basename(f),variable=nm,unit=un,days=nrow(x),min=apply(x,2,min),max=apply(x,2,max),mean=colMeans(x),last=x[nrow(x),],row.names=NULL)
+            allrows[[length(allrows)+1]] <- tab
+            cat("CAF_VARIABLES",basename(f),paste(nm,collapse="|"),"\n")
+            print(tab[grepl("yield|harv|biomass|LAI|coffee|C_c|Wc|shade|W_C",nm,ignore.case=TRUE),],row.names=FALSE)
+          }
+          csv <- list.files("archives/dynacof",pattern="^daily[.]csv$",recursive=TRUE,full.names=TRUE)
+          stopifnot(length(csv)==1)
+          x <- read.csv(csv,check.names=FALSE)
+          stopifnot(nrow(x)==731,all(c("GPP","NPP","LAI","W_tot")%in%names(x)))
+          nm <- names(x)[vapply(x,is.numeric,logical(1))]
+          z <- x[nm]
+          tab <- data.frame(model="DynACof",case="original_Aquiares_reference",variable=nm,unit=NA_character_,days=nrow(x),min=sapply(z,min,na.rm=TRUE),max=sapply(z,max,na.rm=TRUE),mean=sapply(z,mean,na.rm=TRUE),last=sapply(z,tail,1),row.names=NULL)
+          allrows[[length(allrows)+1]] <- tab
+          cat("DYNA_VARIABLES",paste(names(x),collapse="|"),"\n")
+          print(tab[grepl("GPP|NPP|LAI|W_tot|yield|harv|biomass|shade",nm,ignore.case=TRUE),],row.names=FALSE)
+          write.csv(do.call(rbind,allrows),"evidence/native-reference-summary.csv",row.names=FALSE)
+          cat("REFERENCE_COMPARISON_COMPLETE",length(files),nrow(x),"\n")
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sv05-agronomic-reference-comparison
+          path: evidence/
