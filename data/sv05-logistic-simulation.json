@@ -1,0 +1,667 @@
+{
+  "schema_version": 1,
+  "territory": "SV-05",
+  "name": "San Carlos Dos",
+  "status": "simulated_from_authorized_real_reference_measurements",
+  "model": "logistic_cr_2024",
+  "model_doi": "10.3390/agriculture14101723",
+  "source": "https://www.agronomia.ues.edu.sv/agrociencia/index.php/agrociencia/article/download/97/115",
+  "source_location": "Comasagua, La Libertad; separate comparison region",
+  "source_table": 2,
+  "source_page": 12,
+  "cultivation": "shade",
+  "transfer_method": "Four actual published farm-average dimension scenarios applied independently to SV-05. No assumption of frequency or uniform assignment to parcels.",
+  "scenarios": [
+    {
+      "target": "SV-05",
+      "scenario_reference_farm": "San Antonio",
+      "reference_sample_n": 26,
+      "input_height_m": 2.16,
+      "input_shoot_height_m": 1.28,
+      "input_shoot_basal_diameter_cm": 2.21,
+      "plant_size_equivalent_age_years": [
+        2.34160539854802,
+        3.7386404762364016
+      ],
+      "shoot_size_equivalent_age_years": [
+        0.5213888831327853,
+        1.3976214969451872
+      ],
+      "plant_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 142.59111692338772,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 161.13944561879308,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 195.07291344882486,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/Lime",
+            "cultivation": "partial_shade",
+            "height_weeks": 157.52257712757248,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F1",
+            "cultivation": "shade",
+            "height_weeks": 122.17911568273931,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F1",
+            "cultivation": "shade",
+            "height_weeks": 130.98572685564267,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/F1",
+            "cultivation": "shade",
+            "height_weeks": 136.71778378633502,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F1",
+            "cultivation": "partial_shade",
+            "height_weeks": 139.62511140781382,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F2",
+            "cultivation": "shade",
+            "height_weeks": 130.07606858445362,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F2",
+            "cultivation": "shade",
+            "height_weeks": 137.95674182167843,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/F2",
+            "cultivation": "shade",
+            "height_weeks": 168.65691658099888,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F2",
+            "cultivation": "partial_shade",
+            "height_weeks": 136.2186377148151,
+            "diameter_weeks": null
+          }
+        ],
+        "age_min_weeks": 122.17911568273931,
+        "age_max_weeks": 195.07291344882486,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      },
+      "shoot_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 65.8856945847485,
+            "diameter_weeks": 39.13891212092378
+          },
+          {
+            "treatment": "EP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 66.14088383023207,
+            "diameter_weeks": 35.265107753095506
+          },
+          {
+            "treatment": "GP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 72.92439565685751,
+            "diameter_weeks": 40.885960540543095
+          },
+          {
+            "treatment": "PS1/Lime",
+            "cultivation": "partial_shade",
+            "height_weeks": 65.38441018925373,
+            "diameter_weeks": 36.93675516747974
+          },
+          {
+            "treatment": "C/F1",
+            "cultivation": "shade",
+            "height_weeks": 58.723045387791025,
+            "diameter_weeks": 32.519941822684125
+          },
+          {
+            "treatment": "EP/F1",
+            "cultivation": "shade",
+            "height_weeks": 58.82225892259385,
+            "diameter_weeks": 27.758909601744968
+          },
+          {
+            "treatment": "GP/F1",
+            "cultivation": "shade",
+            "height_weeks": 58.74767701167906,
+            "diameter_weeks": 27.73930067211115
+          },
+          {
+            "treatment": "C/F2",
+            "cultivation": "shade",
+            "height_weeks": 60.36598589399006,
+            "diameter_weeks": 27.204768449660904
+          },
+          {
+            "treatment": "EP/F2",
+            "cultivation": "shade",
+            "height_weeks": 59.73819359223128,
+            "diameter_weeks": 31.249241932611163
+          },
+          {
+            "treatment": "GP/F2",
+            "cultivation": "shade",
+            "height_weeks": 67.52063636665251,
+            "diameter_weeks": 35.72013043086372
+          }
+        ],
+        "age_min_weeks": 27.204768449660904,
+        "age_max_weeks": 72.92439565685751,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      }
+    },
+    {
+      "target": "SV-05",
+      "scenario_reference_farm": "Germania",
+      "reference_sample_n": 28,
+      "input_height_m": 1.63,
+      "input_shoot_height_m": 1.32,
+      "input_shoot_basal_diameter_cm": 2.87,
+      "plant_size_equivalent_age_years": [
+        1.5910118864662925,
+        2.1841069199798318
+      ],
+      "shoot_size_equivalent_age_years": [
+        0.7643503023587015,
+        1.4854556840642468
+      ],
+      "plant_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 95.29479695756098,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 99.4814806095064,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 113.96123881724768,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/Lime",
+            "cultivation": "partial_shade",
+            "height_weeks": 97.26068904496076,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F1",
+            "cultivation": "shade",
+            "height_weeks": 83.01502270609498,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F1",
+            "cultivation": "shade",
+            "height_weeks": 84.31700591570808,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/F1",
+            "cultivation": "shade",
+            "height_weeks": 85.82319505340877,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F1",
+            "cultivation": "partial_shade",
+            "height_weeks": 87.44557276456405,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F2",
+            "cultivation": "shade",
+            "height_weeks": 88.36571846679566,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F2",
+            "cultivation": "shade",
+            "height_weeks": 88.31842324435945,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/F2",
+            "cultivation": "shade",
+            "height_weeks": 102.09801357118965,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F2",
+            "cultivation": "partial_shade",
+            "height_weeks": 86.28224289003816,
+            "diameter_weeks": null
+          }
+        ],
+        "age_min_weeks": 83.01502270609498,
+        "age_max_weeks": 113.96123881724768,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      },
+      "shoot_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 69.30505730714663,
+            "diameter_weeks": 63.797545694082956
+          },
+          {
+            "treatment": "EP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 69.90805625492665,
+            "diameter_weeks": 58.76209938041767
+          },
+          {
+            "treatment": "GP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 77.50736395526224,
+            "diameter_weeks": 61.27820839687852
+          },
+          {
+            "treatment": "PS1/Lime",
+            "cultivation": "partial_shade",
+            "height_weeks": 68.97177145731462,
+            "diameter_weeks": 60.07162514030574
+          },
+          {
+            "treatment": "C/F1",
+            "cultivation": "shade",
+            "height_weeks": 61.5458635247785,
+            "diameter_weeks": 51.713732628606536
+          },
+          {
+            "treatment": "EP/F1",
+            "cultivation": "shade",
+            "height_weeks": 61.70840588543715,
+            "diameter_weeks": 49.377999038403566
+          },
+          {
+            "treatment": "GP/F1",
+            "cultivation": "shade",
+            "height_weeks": 61.797880375165086,
+            "diameter_weeks": 48.488787817679004
+          },
+          {
+            "treatment": "PS1/F1",
+            "cultivation": "partial_shade",
+            "height_weeks": 60.090620240210946,
+            "diameter_weeks": 39.88188790132115
+          },
+          {
+            "treatment": "C/F2",
+            "cultivation": "shade",
+            "height_weeks": 63.681377913194076,
+            "diameter_weeks": 54.62402721451438
+          },
+          {
+            "treatment": "EP/F2",
+            "cultivation": "shade",
+            "height_weeks": 63.00693338585418,
+            "diameter_weeks": 51.11137770579937
+          },
+          {
+            "treatment": "GP/F2",
+            "cultivation": "shade",
+            "height_weeks": 71.39963715502638,
+            "diameter_weeks": 57.22587260552565
+          },
+          {
+            "treatment": "PS1/F2",
+            "cultivation": "partial_shade",
+            "height_weeks": 59.32423107549374,
+            "diameter_weeks": 40.805074300192594
+          }
+        ],
+        "age_min_weeks": 39.88188790132115,
+        "age_max_weeks": 77.50736395526224,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      }
+    },
+    {
+      "target": "SV-05",
+      "scenario_reference_farm": "Las Nubes",
+      "reference_sample_n": 12,
+      "input_height_m": 2.25,
+      "input_shoot_height_m": 1.21,
+      "input_shoot_basal_diameter_cm": 1.89,
+      "plant_size_equivalent_age_years": [
+        2.48854715700801,
+        4.137965885719446
+      ],
+      "shoot_size_equivalent_age_years": [
+        0.46096870004799967,
+        1.2437079738336072
+      ],
+      "plant_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 151.82402399687032,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 175.49467520178243,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 215.90871500212637,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/Lime",
+            "cultivation": "partial_shade",
+            "height_weeks": 171.99965210709382,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F1",
+            "cultivation": "shade",
+            "height_weeks": 129.84616928478545,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F1",
+            "cultivation": "shade",
+            "height_weeks": 141.69799947890786,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/F1",
+            "cultivation": "shade",
+            "height_weeks": 148.84413604314568,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F1",
+            "cultivation": "partial_shade",
+            "height_weeks": 150.40893551178095,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F2",
+            "cultivation": "shade",
+            "height_weeks": 137.5733115424843,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F2",
+            "cultivation": "shade",
+            "height_weeks": 148.585404002919,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "GP/F2",
+            "cultivation": "shade",
+            "height_weeks": 185.077139911968,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F2",
+            "cultivation": "partial_shade",
+            "height_weeks": 146.17422509582107,
+            "diameter_weeks": null
+          }
+        ],
+        "age_min_weeks": 129.84616928478545,
+        "age_max_weeks": 215.90871500212637,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      },
+      "shoot_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 59.82387346382116,
+            "diameter_weeks": 26.23108738582428
+          },
+          {
+            "treatment": "GP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 64.89357280470304,
+            "diameter_weeks": 30.252695581997088
+          },
+          {
+            "treatment": "PS1/Lime",
+            "cultivation": "partial_shade",
+            "height_weeks": 59.084788641171784,
+            "diameter_weeks": 24.491843307310397
+          },
+          {
+            "treatment": "GP/F2",
+            "cultivation": "shade",
+            "height_weeks": 60.71491691293156,
+            "diameter_weeks": 24.052194346754504
+          }
+        ],
+        "age_min_weeks": 24.052194346754504,
+        "age_max_weeks": 64.89357280470304,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      }
+    },
+    {
+      "target": "SV-05",
+      "scenario_reference_farm": "El Faro",
+      "reference_sample_n": 6,
+      "input_height_m": 2.57,
+      "input_shoot_height_m": 1.21,
+      "input_shoot_basal_diameter_cm": 1.91,
+      "plant_size_equivalent_age_years": [
+        3.124790136994174,
+        3.9526407983836345
+      ],
+      "shoot_size_equivalent_age_years": [
+        0.475602169663591,
+        1.2437079738336072
+      ],
+      "plant_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 191.63982403841476,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F1",
+            "cultivation": "shade",
+            "height_weeks": 163.04373737301353,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F1",
+            "cultivation": "shade",
+            "height_weeks": 206.2389152576621,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F1",
+            "cultivation": "partial_shade",
+            "height_weeks": 201.32243292424295,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "C/F2",
+            "cultivation": "shade",
+            "height_weeks": 166.74490840548017,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "EP/F2",
+            "cultivation": "shade",
+            "height_weeks": 202.3009553769587,
+            "diameter_weeks": null
+          },
+          {
+            "treatment": "PS1/F2",
+            "cultivation": "partial_shade",
+            "height_weeks": 190.46529887467818,
+            "diameter_weeks": null
+          }
+        ],
+        "age_min_weeks": 163.04373737301353,
+        "age_max_weeks": 206.2389152576621,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      },
+      "shoot_model_output": {
+        "status": "published_scenario_uncalibrated",
+        "scenarios": [
+          {
+            "treatment": "C/Lime",
+            "cultivation": "shade",
+            "height_weeks": 59.82387346382116,
+            "diameter_weeks": 27.06792435002413
+          },
+          {
+            "treatment": "GP/Lime",
+            "cultivation": "shade",
+            "height_weeks": 64.89357280470304,
+            "diameter_weeks": 30.941392846069053
+          },
+          {
+            "treatment": "PS1/Lime",
+            "cultivation": "partial_shade",
+            "height_weeks": 59.084788641171784,
+            "diameter_weeks": 25.3043806676987
+          },
+          {
+            "treatment": "GP/F2",
+            "cultivation": "shade",
+            "height_weeks": 60.71491691293156,
+            "diameter_weeks": 24.81573220762202
+          }
+        ],
+        "age_min_weeks": 24.81573220762202,
+        "age_max_weeks": 64.89357280470304,
+        "range_type": "treatment_and_measurement_scenario_envelope_not_confidence_interval",
+        "history_warning": "Pruning/history unresolved: scenario describes size-equivalent growth, not chronological age.",
+        "chronological_age_confirmed": false,
+        "locally_validated": false,
+        "reference_variety": "Esperanza L4A5",
+        "source": "10.3390/agriculture14101723",
+        "study_weeks": [
+          24,
+          218
+        ]
+      }
+    }
+  ],
+  "simulated_height_range_m": [
+    1.63,
+    2.57
+  ],
+  "simulated_size_equivalent_age_range_years": [
+    1.5910118864662925,
+    4.137965885719446
+  ],
+  "local_observed_height": null,
+  "local_chronological_age": null,
+  "local_plant_count": null,
+  "warning": "Reference scenarios, not a measured or predicted spatial age distribution. No field validation prerequisite; no claim of actual chronological age or plant density. Shoots are regrowth and not whole-plant basal diameters.",
+  "execution_run": 50107501806
+}
