@@ -4,94 +4,226 @@
   "scope": "Canonical reference point El Tablon, not cooperative-wide average or measured on-site",
   "execution_run": 50120050451,
   "weather": {
-    "source": "NASA POWER AG daily LST",
-    "scope": "Canonical MRV SV-05 reference Caserio El Tablon, 1425 m; one scenario point, not ownership boundary or 490-ha average",
-    "master": "CarlosVargasM/DeltaX-MRV/engine/DeltaX-Master-Geometries.json blob ecf0baf69bc3e9555c779d7dd294b67f8ec73a17",
-    "coordinates": [
-      -88.198333,
-      13.77175
-    ],
-    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CRH2M%2CWS2M%2CPS%2CALLSKY_SFC_SW_DWN%2CGWETROOT&community=AG&latitude=13.77175&longitude=-88.198333&start=20250101&end=20260430&format=JSON&time-standard=LST",
+    "territory": "SV-05",
     "period": [
       "2025-01-01",
       "2026-04-30"
     ],
-    "expected_days": 485,
-    "variables": {
-      "T2M": {
-        "valid_days": 485,
-        "unit": "C",
-        "mean": 23.16719587628866,
-        "min": 15.75,
-        "max": 27.56,
-        "sum": null
-      },
-      "T2M_MAX": {
-        "valid_days": 485,
-        "unit": "C",
-        "mean": 29.456226804123713,
-        "min": 20.95,
-        "max": 35.89,
-        "sum": null
-      },
-      "T2M_MIN": {
-        "valid_days": 485,
-        "unit": "C",
-        "mean": 18.31055670103093,
-        "min": 10.02,
-        "max": 22.08,
-        "sum": null
-      },
-      "PRECTOTCORR": {
-        "valid_days": 485,
-        "unit": "mm/day",
-        "mean": 2.9836288659793815,
-        "min": 0,
-        "max": 101.68,
-        "sum": 1447.06
-      },
-      "RH2M": {
-        "valid_days": 485,
-        "unit": "%",
-        "mean": 72.80764948453609,
-        "min": 44.1,
-        "max": 93.71,
-        "sum": null
-      },
-      "WS2M": {
-        "valid_days": 485,
-        "unit": "m/s",
-        "mean": 1.9057113402061856,
-        "min": 0.54,
-        "max": 5.8,
-        "sum": null
-      },
-      "PS": {
-        "valid_days": 485,
-        "unit": "kPa",
-        "mean": 91.10237113402061,
-        "min": 90.76,
-        "max": 91.59,
-        "sum": null
-      },
-      "ALLSKY_SFC_SW_DWN": {
-        "valid_days": 485,
-        "unit": "MJ/m^2/day",
-        "mean": 21.09534020618557,
-        "min": 9.69,
-        "max": 28.12,
-        "sum": null
-      },
-      "GWETROOT": {
-        "valid_days": 485,
-        "unit": "1",
-        "mean": 0.49583505154639174,
-        "min": 0.37,
-        "max": 0.7,
-        "sum": null
-      }
+    "time_standard": "UTC",
+    "source_archive": {
+      "repo": "CarlosVargasM/DeltaX-MRV",
+      "run_id": 46325112423,
+      "artifact_id": 15334739337
     },
-    "complete": true
+    "days": 485,
+    "primary_variables": [
+      "T2M",
+      "T2M_MAX",
+      "T2M_MIN",
+      "PRECTOTCORR",
+      "RH2M",
+      "GWETROOT"
+    ],
+    "complementary_variables": [
+      "ALLSKY_SFC_SW_DWN",
+      "WS2M",
+      "PS"
+    ],
+    "scenarios": [
+      {
+        "roles": [
+          "reference"
+        ],
+        "point_references": [
+          {
+            "lat": 13.77175,
+            "lon": -88.198333,
+            "scope": "Caserío El Tablón; ficha de referencia, 1425 m; ficha de 15 manzanas, no total cooperativa",
+            "status": "reference_only"
+          }
+        ],
+        "coordinates": [
+          -88.125,
+          14
+        ],
+        "cell": "14.000,-88.125",
+        "base_sha256": "a497c08b8bf9d955ab5041759373f7460e76acbfa0ce4db72ee6b559cdc573a9",
+        "daily_sha256": "f0c73e9ac9e8c0955bbf30e1f14310ff94f9748ca4f5fe999912f60bb8872dd0",
+        "complement_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN%2CWS2M%2CPS&community=AG&latitude=14.0&longitude=-88.125&start=20250101&end=20260430&format=JSON&time-standard=UTC",
+        "daily_file": "sv05-weather-14.000,-88.125.csv",
+        "variables": {
+          "T2M": {
+            "mean": 23.164680412371133,
+            "valid_days": 485,
+            "unit": "C",
+            "source": "MRV archive"
+          },
+          "T2M_MAX": {
+            "mean": 29.456226804123713,
+            "valid_days": 485,
+            "unit": "C",
+            "source": "MRV archive"
+          },
+          "T2M_MIN": {
+            "mean": 18.35661855670103,
+            "valid_days": 485,
+            "unit": "C",
+            "source": "MRV archive"
+          },
+          "PRECTOTCORR": {
+            "mean": 2.983319587628866,
+            "valid_days": 485,
+            "unit": "mm/day",
+            "source": "MRV archive"
+          },
+          "RH2M": {
+            "mean": 72.8179587628866,
+            "valid_days": 485,
+            "unit": "%",
+            "source": "MRV archive"
+          },
+          "GWETROOT": {
+            "mean": 0.49641237113402065,
+            "valid_days": 485,
+            "unit": "1",
+            "source": "MRV archive"
+          },
+          "ALLSKY_SFC_SW_DWN": {
+            "mean": 18.63513402061856,
+            "valid_days": 485,
+            "unit": "MJ/m^2/day",
+            "source": "NASA POWER complement"
+          },
+          "WS2M": {
+            "mean": 1.906123711340206,
+            "valid_days": 485,
+            "unit": "m/s",
+            "source": "NASA POWER complement"
+          },
+          "PS": {
+            "mean": 91.10239175257732,
+            "valid_days": 485,
+            "unit": "kPa",
+            "source": "NASA POWER complement"
+          }
+        },
+        "source_geometry_mrv": {
+          "type": "Point",
+          "coordinates": [
+            -88.125,
+            14,
+            927.05
+          ]
+        },
+        "source_geometry_complement": {
+          "type": "Point",
+          "coordinates": [
+            -88.125,
+            14,
+            927.05
+          ]
+        }
+      },
+      {
+        "roles": [
+          "candidate_reference"
+        ],
+        "point_references": [
+          {
+            "lat": 13.513690920403011,
+            "lon": -88.19287713190195,
+            "scope": "FTW 2e 2025; punto interior de geometría candidata SV-05; no sede ni límite de propiedad",
+            "status": "ftw_candidate_geometry_reference_only"
+          }
+        ],
+        "coordinates": [
+          -88.125,
+          13.5
+        ],
+        "cell": "13.500,-88.125",
+        "base_sha256": "0ad186212983963be10c48a54a77f8b04ab0c1f4a9cbb9d79d228fa0d56df0f1",
+        "daily_sha256": "dbc47199fa553a2faf76e8f4555f7c6514bc78ca7e76c9275b1d0018fb4dc3b9",
+        "complement_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN%2CWS2M%2CPS&community=AG&latitude=13.5&longitude=-88.125&start=20250101&end=20260430&format=JSON&time-standard=UTC",
+        "daily_file": "sv05-weather-13.500,-88.125.csv",
+        "variables": {
+          "T2M": {
+            "mean": 27.54381443298969,
+            "valid_days": 485,
+            "unit": "C",
+            "source": "MRV archive"
+          },
+          "T2M_MAX": {
+            "mean": 32.93439175257732,
+            "valid_days": 485,
+            "unit": "C",
+            "source": "MRV archive"
+          },
+          "T2M_MIN": {
+            "mean": 23.288082474226805,
+            "valid_days": 485,
+            "unit": "C",
+            "source": "MRV archive"
+          },
+          "PRECTOTCORR": {
+            "mean": 3.299175257731959,
+            "valid_days": 485,
+            "unit": "mm/day",
+            "source": "MRV archive"
+          },
+          "RH2M": {
+            "mean": 67.17043298969072,
+            "valid_days": 485,
+            "unit": "%",
+            "source": "MRV archive"
+          },
+          "GWETROOT": {
+            "mean": 0.5354639175257732,
+            "valid_days": 485,
+            "unit": "1",
+            "source": "MRV archive"
+          },
+          "ALLSKY_SFC_SW_DWN": {
+            "mean": 21.09534020618557,
+            "valid_days": 485,
+            "unit": "MJ/m^2/day",
+            "source": "NASA POWER complement"
+          },
+          "WS2M": {
+            "mean": 2.0103298969072165,
+            "valid_days": 485,
+            "unit": "m/s",
+            "source": "NASA POWER complement"
+          },
+          "PS": {
+            "mean": 97.66247422680412,
+            "valid_days": 485,
+            "unit": "kPa",
+            "source": "NASA POWER complement"
+          }
+        },
+        "source_geometry_mrv": {
+          "type": "Point",
+          "coordinates": [
+            -88.125,
+            13.5,
+            306.65
+          ]
+        },
+        "source_geometry_complement": {
+          "type": "Point",
+          "coordinates": [
+            -88.125,
+            13.5,
+            306.65
+          ]
+        }
+      }
+    ],
+    "scope": "Regional weather scenarios selected by canonical reference points. No assumption of parcel ownership or cooperative-wide mean.",
+    "execution_run": 50120935237,
+    "artifact_id": 17146742819,
+    "artifact_url": "https://github.com/CarlosVargasM/DeltaX-MRV/actions/runs/50120935237/artifacts/17146742819",
+    "supersedes": "Direct POWER weather acquisition run 50120050451; retained in history, not active weather input"
   },
   "soil": {
     "sand": [
@@ -600,5 +732,5 @@
     ]
   },
   "soil_status": "complete",
-  "source_notes": "NASA POWER regional gridded estimates; SoilGrids modeled 250m point predictions; not direct field measurements. No satellite images downloaded."
+  "source_notes": "Weather: MRV original daily archive plus three NASA POWER complementary variables on identical UTC date basis. Soil: SoilGrids modeled 250m reference-point values retained from prior authorized acquisition. No satellite imagery or masters modified."
 }
