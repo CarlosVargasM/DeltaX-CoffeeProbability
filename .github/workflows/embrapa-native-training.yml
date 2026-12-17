@@ -1,0 +1,93 @@
+name: Embrapa native reference training
+on:
+  push:
+    paths:
+      - '.github/workflows/embrapa-native-training.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  annual:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: embrapa-reference-inputs
+          run-id: 50071696104
+          github-token: ${{ github.token }}
+          path: original-reference
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install dependencies used by original training script
+        run: Rscript -e 'install.packages(c("openxlsx","caret","randomForest","dplyr"))'
+      - name: Prepare original script with portable file paths
+        env:
+          LEVEL: ${{ matrix.level }}
+        run: |
+          python - <<'PY'
+          import os,json,hashlib,re,shutil,difflib
+          from pathlib import Path
+          level=os.environ["LEVEL"]
+          ref=Path("original-reference")
+          root=Path("evidence").resolve()
+          inventory={f["name"]:f["checksum"] for f in json.loads((ref/"verified-inputs.json").read_text())}
+          script=f"08-ml-models-framework-lvl{level}-allyear-1.R"
+          table=f"hls_fs_lvl{level}.tab"
+          for n in (script,table):
+              p=ref/"original"/n
+              assert hashlib.md5(p.read_bytes()).hexdigest()==inventory[n]
+          (root/"featurespace").mkdir(parents=True)
+          (root/f"output_data/models/allyear/level_{level}").mkdir(parents=True)
+          (root/"output_data/results").mkdir(parents=True)
+          shutil.copyfile(ref/"original"/table,root/f"featurespace/hls_fs_lvl{level}.csv")
+          source=(ref/"original"/script).read_text()
+          adapted=re.sub(r"(?i)c:/semear_dataset_caconde",str(root),source)
+          # These imports are unused by the annual RF scripts; retain the training packages and all original parameters.
+          adapted=re.sub(r"(?m)^library\((sf|terra|tidyterra|xgboost)\)\s*$","",adapted)
+          adapted=adapted.replace("library(tidyverse)","library(dplyr)")
+          (root/"native.R").write_text(adapted)
+          (root/"portability.diff").write_text("".join(difflib.unified_diff(source.splitlines(True),adapted.splitlines(True))))
+          PY
+      - name: Execute original reference training
+        run: |
+          set -o pipefail
+          Rscript evidence/native.R 2>&1 | tee evidence/execution.log
+      - name: Verify every original train split and feature combination
+        env:
+          LEVEL: ${{ matrix.level }}
+        shell: Rscript {0}
+        run: |
+          level <- Sys.getenv("LEVEL")
+          folder <- file.path("evidence/output_data/models/allyear",paste0("level_",level))
+          files <- list.files(folder,pattern="RF_confusionMatrix_.*[.]rds$",full.names=TRUE)
+          stopifnot(length(files)==16)
+          models <- list.files(folder,pattern="RF_Model_.*[.]rds$",full.names=TRUE)
+          stopifnot(length(models)==16)
+          result <- do.call(rbind,lapply(files,function(f) {
+            m <- readRDS(f)
+            a <- unname(m$overall["Accuracy"])
+            k <- unname(m$overall["Kappa"])
+            stopifnot(is.finite(a),a>=0,a<=1,is.finite(k),sum(m$table)>0)
+            data.frame(file=basename(f),accuracy=a,kappa=k,validation_n=sum(m$table))
+          }))
+          write.csv(result,"evidence/numerical-checks.csv",row.names=FALSE)
+          print(result)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: embrapa-native-annual-level-${{ matrix.level }}
+          path: |
+            evidence/native.R
+            evidence/portability.diff
+            evidence/execution.log
+            evidence/numerical-checks.csv
+            evidence/output_data/
