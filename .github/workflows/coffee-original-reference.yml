@@ -1,0 +1,93 @@
+name: Coffee original scientific reference verification
+on:
+  push:
+    paths:
+      - '.github/workflows/coffee-original-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dynacof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install original R engine and record source revision
+        shell: bash
+        run: |
+          mkdir -p evidence/dynacof
+          git ls-remote https://github.com/VEZY/DynACof.git HEAD | tee evidence/dynacof/source.txt
+          export DYNACOF_REF="$(cut -f1 evidence/dynacof/source.txt)"
+          Rscript -e 'install.packages("remotes"); remotes::install_github("VEZY/DynACof", ref=Sys.getenv("DYNACOF_REF"), upgrade="never", dependencies=NA)'
+      - name: Execute authors reference and verify numerical outputs
+        shell: Rscript {0}
+        run: |
+          Sys.setenv(TZ="UTC")
+          library(DynACof)
+          period <- as.POSIXct(c("1979-01-01","1980-12-31"),tz="UTC")
+          result <- DynACof::DynACof(Period=period,WriteIt=FALSE,parallel=FALSE)
+          stopifnot(is.list(result),all(c("Parameters","Meteo","Sim") %in% names(result)))
+          sim <- as.data.frame(result$Sim)
+          saveRDS(result,"evidence/dynacof/original-reference.rds")
+          write.csv(sim,"evidence/dynacof/daily.csv",row.names=FALSE)
+          required <- c("GPP","NPP","LAI","W_tot")
+          stopifnot(all(required %in% names(sim)))
+          expected <- as.integer(difftime(period[2],period[1],units="days"))+1L
+          stopifnot(nrow(sim)==expected)
+          summary <- do.call(rbind,lapply(required,function(n) {
+            x <- sim[[n]]
+            stopifnot(is.numeric(x),all(is.finite(x)))
+            data.frame(variable=n,rows=length(x),min=min(x),max=max(x),mean=mean(x),sum=sum(x))
+          }))
+          write.csv(summary,"evidence/dynacof/numerical-checks.csv",row.names=FALSE)
+          print(summary)
+          capture.output(sessionInfo(),file="evidence/dynacof/session.txt")
+          cat("Native reference passed:",nrow(sim),"days,",ncol(sim),"columns\n")
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dynacof-native-reference
+          path: evidence/dynacof/
+  embrapa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve original research dataset catalogue
+        shell: bash
+        run: |
+          mkdir -p evidence/embrapa
+          python - <<'PY'
+          import json, urllib.request, urllib.parse
+          from pathlib import Path
+          p=Path("evidence/embrapa")
+          errors=[]
+          for host in ("redape.dados.embrapa.br","www.redape.dados.embrapa.br"):
+              url="https://"+host+"/api/datasets/:persistentId/?"+urllib.parse.urlencode({"persistentId":"doi:10.48432/4HRRJQ"})
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"DeltaX scientific reproducibility"}),timeout=45) as response:
+                      data=json.load(response)
+                  version=data["data"]["latestVersion"]
+                  files=version["files"]
+                  if not files: raise ValueError("Original dataset contains no files")
+                  (p/"dataset-metadata.json").write_text(json.dumps(data,indent=2,ensure_ascii=False))
+                  inventory=[{"id":f["dataFile"]["id"],"name":f["dataFile"]["filename"],"size":f["dataFile"].get("filesize"),"restricted":f.get("restricted"),"checksum":f["dataFile"].get("checksum")} for f in files]
+                  (p/"inventory.json").write_text(json.dumps(inventory,indent=2,ensure_ascii=False))
+                  print(json.dumps(inventory,indent=2))
+                  break
+              except Exception as e: errors.append({"url":url,"error":str(e)})
+          else:
+              (p/"source-errors.json").write_text(json.dumps(errors,indent=2))
+              raise SystemExit("Original Embrapa reference catalogue inaccessible; no substitute data used")
+          PY
+      - name: Identify current implementation without mislabeling as original
+        if: always()
+        run: |
+          python -m py_compile growth_stages.py
+          echo "Current stage adapter is not the published hierarchical fitted model. Original reference execution remains unverified." | tee evidence/embrapa/execution-status.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: embrapa-original-source-evidence
+          path: evidence/embrapa/
