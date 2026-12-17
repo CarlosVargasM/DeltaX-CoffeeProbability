@@ -1,0 +1,215 @@
+{
+  "territory": "SV-05",
+  "scope": "Two regional weather scenarios using shared reference-point soil and original Caturra/Erythrina model parameters; not measured cooperative stocks",
+  "period": [
+    "2025-01-01",
+    "2026-04-30"
+  ],
+  "weather_run": 50120935237,
+  "execution_run": 50125186928,
+  "artifact_id": 17148073605,
+  "original_revision": "dbe67964825edffda1b42b4de2f05d38f37eedbe",
+  "verification": "Seven selected continuous output metrics finite on all 485 days per scenario; Harvest_Fruit NA on all 485 days, verified against native Date_harvest. No harvest simulated. Other columns retained in native artifact, not asserted fully finite.",
+  "results": [
+    {
+      "model": "DynACof 1.5.1",
+      "scope": "SV05 regional weather and reference soil; original Aquiares Caturra/Erythrina physiology and management as explicit scenario; CO2=400 ppm from original CAF2021 CO2A parameter, not local measurement; plant reference height 2.16m; not local inventory",
+      "days": 485,
+      "variables": 249,
+      "weather": "sv05-weather-13.500,-88.125.csv",
+      "soil": {
+        "depth_m": 2,
+        "layers_mm": [
+          300,
+          700,
+          1000
+        ],
+        "field_capacity_mm": [
+          99.45,
+          227.6,
+          332
+        ],
+        "wilting_point_mm": [
+          75,
+          186.7,
+          242
+        ],
+        "porosity": 0.5582075471698
+      },
+      "metrics": [
+        {
+          "variable": "GPP",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.07657493790072,
+          "max": 7.694193377073,
+          "mean": 4.403666730961,
+          "last": 7.567049262633
+        },
+        {
+          "variable": "NPP",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.054627614226,
+          "max": 3.38500921364,
+          "mean": 2.214253917074,
+          "last": 3.196750343648
+        },
+        {
+          "variable": "LAI",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.02369330453564,
+          "max": 4.033074662413,
+          "mean": 2.152794608954,
+          "last": 4.033074662413
+        },
+        {
+          "variable": "W_tot",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 518.448481838568,
+          "max": 602.640642674452,
+          "mean": 554.062805221903,
+          "last": 594.092563959171
+        },
+        {
+          "variable": "LAI_Tree",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.0003702127659574,
+          "max": 0.9990351299684,
+          "mean": 0.2113712557499,
+          "last": 0.5162762971868
+        },
+        {
+          "variable": "Stocking_Tree",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.025,
+          "max": 0.025,
+          "mean": 0.025,
+          "last": 0.025
+        },
+        {
+          "variable": "Harvest_Fruit",
+          "finite_days": 0,
+          "not_applicable_days": 485,
+          "min": null,
+          "max": null,
+          "mean": null,
+          "last": null
+        },
+        {
+          "variable": "Harvest_Maturity",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        }
+      ]
+    },
+    {
+      "model": "DynACof 1.5.1",
+      "scope": "SV05 regional weather and reference soil; original Aquiares Caturra/Erythrina physiology and management as explicit scenario; CO2=400 ppm from original CAF2021 CO2A parameter, not local measurement; plant reference height 2.16m; not local inventory",
+      "days": 485,
+      "variables": 249,
+      "weather": "sv05-weather-14.000,-88.125.csv",
+      "soil": {
+        "depth_m": 2,
+        "layers_mm": [
+          300,
+          700,
+          1000
+        ],
+        "field_capacity_mm": [
+          99.45,
+          227.6,
+          332
+        ],
+        "wilting_point_mm": [
+          75,
+          186.7,
+          242
+        ],
+        "porosity": 0.5582075471698
+      },
+      "metrics": [
+        {
+          "variable": "GPP",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.06767277480711,
+          "max": 7.090239837092,
+          "mean": 3.939142249561,
+          "last": 6.904928664773
+        },
+        {
+          "variable": "NPP",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.04820679179225,
+          "max": 3.426618144923,
+          "mean": 2.193708281415,
+          "last": 3.384168875516
+        },
+        {
+          "variable": "LAI",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.02369330453564,
+          "max": 4.008058824352,
+          "mean": 2.100214238638,
+          "last": 4.008058824352
+        },
+        {
+          "variable": "W_tot",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 523.600092974984,
+          "max": 614.274551964114,
+          "mean": 547.35096482713,
+          "last": 607.449610536654
+        },
+        {
+          "variable": "LAI_Tree",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.0003702127659574,
+          "max": 0.9774717080347,
+          "mean": 0.1957277426258,
+          "last": 0.527164834917
+        },
+        {
+          "variable": "Stocking_Tree",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0.025,
+          "max": 0.025,
+          "mean": 0.025,
+          "last": 0.025
+        },
+        {
+          "variable": "Harvest_Fruit",
+          "finite_days": 0,
+          "not_applicable_days": 485,
+          "min": null,
+          "max": null,
+          "mean": null,
+          "last": null
+        },
+        {
+          "variable": "Harvest_Maturity",
+          "finite_days": 485,
+          "not_applicable_days": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        }
+      ]
+    }
+  ]
+}
