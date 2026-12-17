@@ -23,7 +23,24 @@ res<-DynACof::DynACof(Period=period,WriteIt=FALSE,parallel=FALSE,Inpath=p,FileNa
 x<-as.data.frame(res$Sim)
 stopifnot(nrow(x)==485,all(c("GPP","NPP","LAI","W_tot")%in%names(x)),abs(res$Parameters$Wf1-fc[1])<1e-6,abs(res$Parameters$Latitude-13.77175)<1e-6)
 v<-c("GPP","NPP","LAI","W_tot","LAI_Tree","Stocking_Tree","Harvest_Fruit","Harvest_Maturity")
-metrics<-lapply(intersect(v,names(x)),function(k){z<-x[[k]];stopifnot(all(is.finite(z)));list(variable=k,min=min(z),max=max(z),mean=mean(z),last=tail(z,1))})
+# Preserve native output before evaluating numerical validity.
+write.csv(data.frame(date=d$date,x,check.names=FALSE),file.path(out,"daily.csv"),row.names=FALSE)
+saveRDS(res,file.path(out,"native.rds"))
+diagnostics<-lapply(intersect(v,names(x)),function(k){
+ z<-x[[k]];list(variable=k,finite=sum(is.finite(z)),na=sum(is.na(z)&!is.nan(z)),nan=sum(is.nan(z)),inf=sum(is.infinite(z)),first_nonfinite=if(any(!is.finite(z)))d$date[which(!is.finite(z))[1]] else NULL)
+})
+cat("SV05_DYNACOF_DIAGNOSTICS ",jsonlite::toJSON(diagnostics,auto_unbox=TRUE),"\n",sep="")
+jsonlite::write_json(diagnostics,file.path(out,"diagnostics.json"),auto_unbox=TRUE,pretty=TRUE)
+metrics<-lapply(intersect(v,names(x)),function(k){
+ z<-x[[k]]
+ # Upstream R/2-coffee_model.R explicitly assigns NA_real_ on non-harvest days.
+ if(k=="Harvest_Fruit"){
+   stopifnot(!any(is.nan(z)|is.infinite(z)))
+   stopifnot(all(is.na(z)==is.na(x$Date_harvest)))
+ }else stopifnot(all(is.finite(z)))
+ good<-is.finite(z);n<-sum(good)
+ list(variable=k,finite_days=n,not_applicable_days=length(z)-n,min=if(n)min(z[good])else NULL,max=if(n)max(z[good])else NULL,mean=if(n)mean(z[good])else NULL,last=if(is.finite(tail(z,1)))tail(z,1)else NULL)
+})
 write.csv(data.frame(date=d$date,x,check.names=FALSE),file.path(out,"daily.csv"),row.names=FALSE)
 saveRDS(res,file.path(out,"native.rds"))
 report<-list(model="DynACof 1.5.1",scope="SV05 regional weather and reference soil; original Aquiares Caturra/Erythrina physiology and management as explicit scenario; CO2=400 ppm from original CAF2021 CO2A parameter, not local measurement; plant reference height 2.16m; not local inventory",days=nrow(x),variables=ncol(x),weather=basename(weather),soil=list(depth_m=2,layers_mm=c(300,700,1000),field_capacity_mm=fc,wilting_point_mm=wp,porosity=porosity),metrics=metrics)
