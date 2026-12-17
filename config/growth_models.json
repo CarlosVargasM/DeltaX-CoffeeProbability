@@ -48,17 +48,38 @@
       "priority": 3,
       "source": "https://doi.org/10.48432/4HRRJQ",
       "purpose": "Etapas, poda y renovación",
-      "status": "adapted_ensemble_code_compiles_original_hierarchical_pipeline_and_reference_execution_pending",
-      "path": "growth_stages.py"
+      "status": "original_reference_inputs_verified_native_training_pending",
+      "path": "growth_stages.py",
+      "source_run": 50071696104,
+      "source_artifact_id": 17124498539,
+      "reference_inputs": {
+        "scripts": 17,
+        "tables": 4,
+        "checksums": "verified MD5"
+      }
     },
     {
       "id": "dynacof",
       "priority": 4,
       "source": "https://github.com/VEZY/DynACof",
       "purpose": "Simulación de crecimiento, biomasa, agua y sombra",
-      "status": "native_R_adapter_written_execution_pending",
+      "status": "native_reference_execution_passed",
       "path": "models/run_dynacof.R",
-      "license": "GPL-3.0"
+      "license": "GPL-3.0",
+      "version": "1.5.1",
+      "source_revision": "dbe67964825edffda1b42b4de2f05d38f37eedbe",
+      "test_run": 50071606962,
+      "reference_results": {
+        "days": 731,
+        "columns": 162,
+        "verified_variables": [
+          "GPP",
+          "NPP",
+          "LAI",
+          "W_tot"
+        ],
+        "artifact_id": 17124966575
+      }
     }
   ],
   "constraints": {
