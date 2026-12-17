@@ -87,7 +87,9 @@
     "other_projects": "deferred",
     "automatic_satellite_download": false,
     "unvalidated_ages": "Entregar estimaciones producidas por los modelos con parámetros originales; distinguir edad estimada de observada. No exigir calibración ni validación de campo adicional.",
-    "execution": "Integrar, corregir compatibilidad, ejecutar y publicar resultados disponibles; comprobar funcionamiento técnico sin alterar parámetros originales."
+    "execution": "Integrar, corregir compatibilidad, ejecutar y publicar resultados disponibles; comprobar funcionamiento técnico sin alterar parámetros originales.",
+    "sv05_satellite_inputs": "Closed to new satellite acquisitions; reuse existing authorized archives and derived tables only.",
+    "unavailable_results": "Publish each requested result that cannot be obtained from existing inputs as null with explicit status and specific missing prerequisites; do not substitute zero, synthetic data, or unverified extrapolations. Continue computing every obtainable result. Distinguish unavailable from pending processing and estimates from direct observations."
   },
   "limitations_register": "docs/implementation_limits.md"
 }
