@@ -1,0 +1,42 @@
+{
+  "territory": "SV-05",
+  "name": "San Carlos Dos",
+  "status": "reference_scenarios_completed_local_calibration_not_established",
+  "source_master": {
+    "repository": "CarlosVargasM/DeltaX-MRV",
+    "path": "engine/DeltaX-Master-Cooperatives.json",
+    "blob_sha": "e2fde88e3ee9b1f091bfd2d3392a74edcf219310",
+    "reported_area_ha": 490,
+    "area_status": "reported_not_delimited",
+    "territory_status": "boundary_pending",
+    "activity": "Café, cacao"
+  },
+  "existing_inputs": {
+    "weather_days_per_cell": 485,
+    "weather_cells": 2,
+    "soil_scope": "SoilGrids reference point only",
+    "individual_dimensions": "Four published Comasagua farm means, not San Carlos Dos individuals",
+    "spectral_observations": 4442720,
+    "spectral_observations_scope": "Repeated archived observations 2026-09 to 2026-12; no coffee/non-coffee individual labels"
+  },
+  "actual_coffee_cultivated_ha": null,
+  "coffee_count": null,
+  "non_coffee_tree_count": null,
+  "individual_species": null,
+  "local_age": null,
+  "calibration_blocker": "Local coffee-specific area, planting density or detections, cultivar, pruning and planting ages, individual height/diameter, management and harvest observations are not established in current data; model reference age and tree stocking are not a local inventory.",
+  "full_sun_pilot": {
+    "canonical_id": null,
+    "site": null,
+    "status": "native_full_sun_reference_scenarios_verified_actual_pilot_unidentified",
+    "run_id": 50494215181,
+    "scope": "Same archived weather and reference soil; no cooperative selected without evidence."
+  },
+  "warning": "Master records 490 ha reported as undelimited cooperative area for coffee and cacao; not coffee-only hectares. Earlier 574 ha documentary figure is not reconciled; do not multiply either as total coffee area.",
+  "outputs": [
+    "data/sv05-logistic-sun-comparison.json",
+    "data/sv05-caf2021-paired-simulation.json",
+    "data/sv05-dynacof-paired-simulation.json",
+    "data/embrapa-native-reference-summary.json"
+  ]
+}

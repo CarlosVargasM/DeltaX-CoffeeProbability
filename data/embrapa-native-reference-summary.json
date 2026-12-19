@@ -321,5 +321,53 @@
   ],
   "models_verified": 48,
   "local_inference": null,
-  "local_blocker": "Current SV05 features are four months of Sentinel-2 DN, not the original calibrated annual HLS feature space; local labels and compatible inputs not established."
+  "local_blocker": "Current SV05 features are four months of Sentinel-2 DN, not the original calibrated annual HLS feature space; local labels and compatible inputs not established.",
+  "reference_feature_space": {
+    "source": "Original Embrapa artifact 17124498539 (metadata and CSV headers/counts independently read)",
+    "level_1": {
+      "features": 1125,
+      "samples": 784,
+      "classes": {
+        "antropica": 567,
+        "nativa": 217
+      }
+    },
+    "level_2": {
+      "features": 1125,
+      "samples": 567,
+      "classes": {
+        "perene": 218,
+        "pastagem": 296,
+        "temporaria": 53
+      }
+    },
+    "level_3": {
+      "features": 1125,
+      "samples": 237,
+      "classes": {
+        "cafe": 207,
+        "silvicultura": 30
+      }
+    },
+    "level_4": {
+      "features": 5505,
+      "samples": 118,
+      "classes": {
+        "PR": 47,
+        "RN": 15,
+        "ES": 31,
+        "PL": 25
+      },
+      "labels": {
+        "PR": "producing",
+        "RN": "stumped-renewed",
+        "ES": "skeletonized",
+        "PL": "planted"
+      },
+      "original_script": "08-ml-models-fieldwork-full-wRFE-1.R",
+      "required_selection": "Selected_Variables_Best_Model_RFE_2023.csv",
+      "selection_file_in_published_catalogue": false,
+      "status": "native_level4_execution_not_verified; exact feature-selection file not listed in public dataset metadata; commercial use rights not established"
+    }
+  }
 }

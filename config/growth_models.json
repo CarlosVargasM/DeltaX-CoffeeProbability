@@ -14,7 +14,9 @@
       "name": null,
       "country": "SV",
       "cultivation": "full_sun",
-      "canonical_id": null
+      "canonical_id": null,
+      "reference_run": 50494215181,
+      "status": "native_reference_scenario_executed_actual_pilot_unidentified"
     }
   ],
   "models": [
@@ -71,7 +73,8 @@
         "evidence_path": "data/embrapa-native-reference-summary.json"
       },
       "license": "Embrapa (CC BY-NC 4.0)",
-      "license_note": "No authorization for commercial use inferred; do not redistribute licensed original scripts, tables or fitted weights or use them commercially without appropriate rights."
+      "license_note": "No authorization for commercial use inferred; do not redistribute licensed original scripts, tables or fitted weights or use them commercially without appropriate rights.",
+      "local_status": "not_calibrated; level 4 exact selected feature file absent from original published catalogue; NC license"
     },
     {
       "id": "dynacof",
@@ -110,5 +113,6 @@
     "sv05_satellite_inputs": "Closed to new satellite acquisitions; reuse existing authorized archives and derived tables only.",
     "unavailable_results": "Publish each requested result that cannot be obtained from existing inputs as null with explicit status and specific missing prerequisites; do not substitute zero, synthetic data, or unverified extrapolations. Continue computing every obtainable result. Distinguish unavailable from pending processing and estimates from direct observations."
   },
-  "limitations_register": "docs/implementation_limits.md"
+  "limitations_register": "docs/implementation_limits.md",
+  "calibration_readiness": "data/sv05-calibration-readiness.json"
 }
