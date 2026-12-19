@@ -26,7 +26,8 @@
       "status": "published_equations_implemented_tests_passed",
       "path": "growth_logistic.py",
       "test_run": 49825903190,
-      "license": "CC BY 4.0 (published article)"
+      "license": "CC BY 4.0 (published article)",
+      "paired_reference": "data/sv05-logistic-sun-comparison.json"
     },
     {
       "id": "caf2021",
@@ -43,7 +44,9 @@
         "variables": 172,
         "finite_values": 3280212
       },
-      "license": "Unconfirmed; source archive has no LICENSE file; do not redistribute upstream code"
+      "license": "Unconfirmed; source archive has no LICENSE file; do not redistribute upstream code",
+      "paired_scenario_run": 50494215181,
+      "paired_scenario_status": "started; not yet verified"
     },
     {
       "id": "embrapa_2025",
@@ -89,7 +92,9 @@
           "W_tot"
         ],
         "artifact_id": 17124966575
-      }
+      },
+      "paired_scenario_run": 50494215181,
+      "paired_scenario_status": "started; not yet verified"
     }
   ],
   "constraints": {
