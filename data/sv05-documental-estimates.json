@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "territory": "SV-05",
+  "name": "San Carlos Dos",
+  "retrieved": "2026-12-19",
+  "status": "documentary_and_external_reference_estimates_not_local_inventory",
+  "sources": {
+    "cesppo": {
+      "title": "CESPPO – ACPA San Carlos Dos",
+      "url": "https://www.cesppo.org.sv/miembros/acpa-san-carlos/",
+      "date": "undated profile",
+      "production_ha": 574,
+      "varieties": [
+        "Pacamara",
+        "Bourbon",
+        "Pacas",
+        "Sarchimor"
+      ],
+      "harvest_months": [
+        "December",
+        "March"
+      ],
+      "altitude_m": 1425,
+      "scope": "Cooperative profile; not a georeferenced 2026 measurement"
+    },
+    "ico": {
+      "title": "International Coffee Organization, country coffee profile: El Salvador, ICC-117-8",
+      "url": "https://www.ico.org/documents/cy2015-16/icc-117-8c-profile-el-salvador.pdf#page=17",
+      "date": "2016",
+      "density_coffee_plants_per_ha": 3575,
+      "scope": "National historical mean; not a local planting density"
+    },
+    "inb": {
+      "title": "Inventario Nacional de Bosques de El Salvador",
+      "url": "https://visorsima.ambiente.gob.sv/storage/ecosistema_documentos/1/WjvY6Ap5pMKIwQAX3lqEwPLvs2Gs4thhOBIbmVET.pdf",
+      "date": "2017–2018",
+      "section": "5.4.3.1; shade-coffee stratum trees DBH ≥10 cm",
+      "tree_density_per_ha": 257,
+      "minimum_dbh_cm": 10,
+      "scope": "National historical shade-coffee stratum mean; not an inventory of San Carlos Dos"
+    },
+    "cafesv": {
+      "title": "Café de El Salvador – San Carlos Dos",
+      "url": "https://regiones.cafedeelsalvador.com/finca.php?id=155",
+      "date": "undated lot profile",
+      "reported_flora_common_names": [
+        "pepetos (Inga spp.)",
+        "aguacate",
+        "macadamia"
+      ],
+      "shade_common_names": [
+        "pepetos (Inga spp.)"
+      ],
+      "scope": "Flora and shade reported at the lot/profile level; no identified individual trees"
+    },
+    "isc": {
+      "title": "Instituto Salvadoreño del Café – Caracterización Cacahuatique",
+      "url": "https://isc.gob.sv/consejo-salvadoreno-del-cafe-realiza-entrega-oficial-de-resultados-de-caracterizacion-organoleptica-del-cafe-con-denominacion-de-origen-cacahuatique/",
+      "date": "2019",
+      "confirmed_variety_in_sample": "Pacamara",
+      "scope": "Sample from San Carlos Dos, no distribution or individual inventory"
+    }
+  },
+  "reported_master_area_ha": 490,
+  "reported_master_area_scope": "MRV undelimited cooperative area, café and cacao; not reconciled with CESPPO coffee production profile",
+  "results": {
+    "coffee_production_area_ha": {
+      "value": 574,
+      "status": "documentary",
+      "source": "cesppo",
+      "observed_satellite_ha": null
+    },
+    "coffee_plants": {
+      "value": 2052050,
+      "status": "conditional_extrapolation",
+      "formula": "574 ha × 3575 plants/ha",
+      "sources": [
+        "cesppo",
+        "ico"
+      ],
+      "local_count": null
+    },
+    "trees_dbh_ge_10_cm": {
+      "value": 147518,
+      "status": "conditional_extrapolation",
+      "formula": "574 ha × 257 trees/ha",
+      "sources": [
+        "cesppo",
+        "inb"
+      ],
+      "minimum_dbh_cm": 10,
+      "local_count": null
+    },
+    "tree_flora": {
+      "reported_names": [
+        "pepetos (Inga spp.)",
+        "aguacate",
+        "macadamia"
+      ],
+      "explicit_shade_names": [
+        "pepetos (Inga spp.)"
+      ],
+      "status": "documentary_lot_profile",
+      "source": "cafesv",
+      "local_individual_species": null
+    },
+    "coffee_height_reference_m": {
+      "range": [
+        1.63,
+        2.57
+      ],
+      "status": "external_reference_only",
+      "scope": "Published Comasagua farm means; not local measurements",
+      "local_height": null,
+      "source": "data/sv05-logistic-sun-comparison.json"
+    },
+    "coffee_size_equivalent_age_reference_years": {
+      "range": [
+        1.5910118864662925,
+        4.137965885719446
+      ],
+      "status": "external_reference_only",
+      "scope": "Logistic Costa Rica 2024 applied to Comasagua farm heights under shade; not chronological age or calibrated local distribution",
+      "local_age": null,
+      "source": "data/sv05-logistic-sun-comparison.json"
+    },
+    "coffee_varieties": {
+      "values": [
+        "Pacamara",
+        "Bourbon",
+        "Pacas",
+        "Sarchimor"
+      ],
+      "status": "documentary",
+      "source": "cesppo",
+      "individually_identified": null
+    }
+  },
+  "measurement_note": "All conditional estimates assume the documented 574 ha are planted under the stated historical average density. Neither density nor actual cultivated area was independently measured for 2026. Do not aggregate these estimates into verified inventory or substitute them for geospatial classification."
+}

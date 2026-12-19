@@ -32,11 +32,19 @@
     "run_id": 50494215181,
     "scope": "Same archived weather and reference soil; no cooperative selected without evidence."
   },
-  "warning": "Master records 490 ha reported as undelimited cooperative area for coffee and cacao; not coffee-only hectares. Earlier 574 ha documentary figure is not reconciled; do not multiply either as total coffee area.",
+  "warning": "MRV 490 ha describes reported undelimited cooperative area for coffee/cacao; CESPPO documents 574 ha coffee production, not reconciled with MRV. Conditional extrapolation is published separately with provenance and does not replace local measurements.",
   "outputs": [
     "data/sv05-logistic-sun-comparison.json",
     "data/sv05-caf2021-paired-simulation.json",
     "data/sv05-dynacof-paired-simulation.json",
     "data/embrapa-native-reference-summary.json"
-  ]
+  ],
+  "documentary_evidence": "data/sv05-documental-estimates.json",
+  "documented_coffee_production_area_ha": 574,
+  "documentary_source": "CESPPO cooperative profile; undated, not georeferenced or reconciled with MRV",
+  "conditional_estimates": {
+    "coffee_plants": 2052050,
+    "trees_dbh_ge_10_cm": 147518,
+    "warning": "Conditional on 574 ha and national historical density, not a local count or validated territorial area."
+  }
 }
