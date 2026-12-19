@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "source_doi": "10.48432/4HRRJQ",
+  "license": {
+    "name": "Embrapa (CC BY-NC 4.0)",
+    "uri": "https://www.redape.dados.embrapa.br/licenses/embrapa-by-nc-4.0.xhtml",
+    "verified_from": "original-reference artifact 17124498539 metadata.json",
+    "restriction": "No authorization for commercial use inferred; do not redistribute licensed original scripts, tables or fitted weights or use them commercially without appropriate rights."
+  },
+  "run_id": 50072661454,
+  "run_url": "https://github.com/CarlosVargasM/DeltaX-CoffeeProbability/actions/runs/50072661454",
+  "status": "native_annual_rf_reference_training_passed_three_levels",
+  "scope": "Annual 2023 reference data; three levels; 16 combinations per level; not a local territorial classification or complete level-4 hierarchy.",
+  "levels": [
+    {
+      "level": 1,
+      "job_id": 154371987624,
+      "results": [
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.4_2023.rds",
+          "accuracy": 0.9638298,
+          "kappa": 0.9106764,
+          "validation_n": 470
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.5_2023.rds",
+          "accuracy": 0.9693878,
+          "kappa": 0.9233202,
+          "validation_n": 392
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.6_2023.rds",
+          "accuracy": 0.9649682,
+          "kappa": 0.9122415,
+          "validation_n": 314
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.7_2023.rds",
+          "accuracy": 0.987234,
+          "kappa": 0.9682504,
+          "validation_n": 235
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.4_2023.rds",
+          "accuracy": 0.9744681,
+          "kappa": 0.9361991,
+          "validation_n": 470
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.5_2023.rds",
+          "accuracy": 0.9719388,
+          "kappa": 0.9295102,
+          "validation_n": 392
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.6_2023.rds",
+          "accuracy": 0.9585987,
+          "kappa": 0.9005312,
+          "validation_n": 314
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.7_2023.rds",
+          "accuracy": 0.9574468,
+          "kappa": 0.8936652,
+          "validation_n": 235
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.4_2023.rds",
+          "accuracy": 0.9702128,
+          "kappa": 0.9269538,
+          "validation_n": 470
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.5_2023.rds",
+          "accuracy": 0.9642857,
+          "kappa": 0.9110448,
+          "validation_n": 392
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.6_2023.rds",
+          "accuracy": 0.9649682,
+          "kappa": 0.9134726,
+          "validation_n": 314
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.7_2023.rds",
+          "accuracy": 0.9829787,
+          "kappa": 0.9582593,
+          "validation_n": 235
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.4_2023.rds",
+          "accuracy": 0.9808511,
+          "kappa": 0.9520354,
+          "validation_n": 470
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.5_2023.rds",
+          "accuracy": 0.9642857,
+          "kappa": 0.9130076,
+          "validation_n": 392
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.6_2023.rds",
+          "accuracy": 0.9808917,
+          "kappa": 0.9532947,
+          "validation_n": 314
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.7_2023.rds",
+          "accuracy": 0.987234,
+          "kappa": 0.9682504,
+          "validation_n": 235
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "job_id": 154371986784,
+      "results": [
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.4_2023.rds",
+          "accuracy": 0.9120235,
+          "kappa": 0.8430789,
+          "validation_n": 341
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.5_2023.rds",
+          "accuracy": 0.943662,
+          "kappa": 0.8994979,
+          "validation_n": 284
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.6_2023.rds",
+          "accuracy": 0.9469027,
+          "kappa": 0.9039728,
+          "validation_n": 226
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.7_2023.rds",
+          "accuracy": 0.9294118,
+          "kappa": 0.8768934,
+          "validation_n": 170
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.4_2023.rds",
+          "accuracy": 0.941349,
+          "kappa": 0.894124,
+          "validation_n": 341
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.5_2023.rds",
+          "accuracy": 0.9295775,
+          "kappa": 0.8742751,
+          "validation_n": 284
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.6_2023.rds",
+          "accuracy": 0.9292035,
+          "kappa": 0.8730605,
+          "validation_n": 226
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.7_2023.rds",
+          "accuracy": 0.9588235,
+          "kappa": 0.9271146,
+          "validation_n": 170
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.4_2023.rds",
+          "accuracy": 0.9178886,
+          "kappa": 0.8540887,
+          "validation_n": 341
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.5_2023.rds",
+          "accuracy": 0.9260563,
+          "kappa": 0.8665593,
+          "validation_n": 284
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.6_2023.rds",
+          "accuracy": 0.920354,
+          "kappa": 0.8590192,
+          "validation_n": 226
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.7_2023.rds",
+          "accuracy": 0.9529412,
+          "kappa": 0.9168348,
+          "validation_n": 170
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.4_2023.rds",
+          "accuracy": 0.9325513,
+          "kappa": 0.8783503,
+          "validation_n": 341
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.5_2023.rds",
+          "accuracy": 0.9542254,
+          "kappa": 0.9184124,
+          "validation_n": 284
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.6_2023.rds",
+          "accuracy": 0.920354,
+          "kappa": 0.8564522,
+          "validation_n": 226
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.7_2023.rds",
+          "accuracy": 0.9470588,
+          "kappa": 0.9062959,
+          "validation_n": 170
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "job_id": 154371987631,
+      "results": [
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.4_2023.rds",
+          "accuracy": 0.9859155,
+          "kappa": 0.9332079,
+          "validation_n": 142
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.5_2023.rds",
+          "accuracy": 0.9915254,
+          "kappa": 0.9606929,
+          "validation_n": 118
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.6_2023.rds",
+          "accuracy": 1,
+          "kappa": 1,
+          "validation_n": 95
+        },
+        {
+          "file": "RF_confusionMatrix_allBandIndex_0.7_2023.rds",
+          "accuracy": 0.9859155,
+          "kappa": 0.9332079,
+          "validation_n": 71
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.4_2023.rds",
+          "accuracy": 0.971831,
+          "kappa": 0.8594059,
+          "validation_n": 142
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.5_2023.rds",
+          "accuracy": 1,
+          "kappa": 1,
+          "validation_n": 118
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.6_2023.rds",
+          "accuracy": 0.9894737,
+          "kappa": 0.9505466,
+          "validation_n": 95
+        },
+        {
+          "file": "RF_confusionMatrix_band_0.7_2023.rds",
+          "accuracy": 0.9859155,
+          "kappa": 0.9332079,
+          "validation_n": 71
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.4_2023.rds",
+          "accuracy": 0.9929577,
+          "kappa": 0.9674162,
+          "validation_n": 142
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.5_2023.rds",
+          "accuracy": 0.9491525,
+          "kappa": 0.7414171,
+          "validation_n": 118
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.6_2023.rds",
+          "accuracy": 0.9684211,
+          "kappa": 0.8516398,
+          "validation_n": 95
+        },
+        {
+          "file": "RF_confusionMatrix_index_0.7_2023.rds",
+          "accuracy": 0.971831,
+          "kappa": 0.8594059,
+          "validation_n": 71
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.4_2023.rds",
+          "accuracy": 1,
+          "kappa": 1,
+          "validation_n": 142
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.5_2023.rds",
+          "accuracy": 1,
+          "kappa": 1,
+          "validation_n": 118
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.6_2023.rds",
+          "accuracy": 1,
+          "kappa": 1,
+          "validation_n": 95
+        },
+        {
+          "file": "RF_confusionMatrix_NDVI-NDWI_0.7_2023.rds",
+          "accuracy": 0.9859155,
+          "kappa": 0.9332079,
+          "validation_n": 71
+        }
+      ]
+    }
+  ],
+  "models_verified": 48,
+  "local_inference": null,
+  "local_blocker": "Current SV05 features are four months of Sentinel-2 DN, not the original calibrated annual HLS feature space; local labels and compatible inputs not established."
+}

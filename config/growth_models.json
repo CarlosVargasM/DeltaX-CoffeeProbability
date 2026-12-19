@@ -25,7 +25,8 @@
       "purpose": "Edad estimada a partir de altura y diámetro basal",
       "status": "published_equations_implemented_tests_passed",
       "path": "growth_logistic.py",
-      "test_run": 49825903190
+      "test_run": 49825903190,
+      "license": "CC BY 4.0 (published article)"
     },
     {
       "id": "caf2021",
@@ -41,14 +42,15 @@
         "days_per_case": 6357,
         "variables": 172,
         "finite_values": 3280212
-      }
+      },
+      "license": "Unconfirmed; source archive has no LICENSE file; do not redistribute upstream code"
     },
     {
       "id": "embrapa_2025",
       "priority": 3,
       "source": "https://doi.org/10.48432/4HRRJQ",
       "purpose": "Etapas, poda y renovación",
-      "status": "original_reference_inputs_verified_native_training_pending",
+      "status": "native_annual_rf_reference_training_passed_three_levels",
       "path": "growth_stages.py",
       "source_run": 50071696104,
       "source_artifact_id": 17124498539,
@@ -56,7 +58,15 @@
         "scripts": 17,
         "tables": 4,
         "checksums": "verified MD5"
-      }
+      },
+      "reference_training": {
+        "run_id": 50072661454,
+        "levels": 3,
+        "models_verified": 48,
+        "evidence_path": "data/embrapa-native-reference-summary.json"
+      },
+      "license": "Embrapa (CC BY-NC 4.0)",
+      "license_note": "No authorization for commercial use inferred; do not redistribute licensed original scripts, tables or fitted weights or use them commercially without appropriate rights."
     },
     {
       "id": "dynacof",

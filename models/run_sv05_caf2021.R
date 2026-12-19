@@ -1,5 +1,7 @@
 args <- commandArgs(TRUE)
-stopifnot(length(args)==4)
+stopifnot(length(args)%in%c(4L,5L))
+mode <- if(length(args)==5L) args[5] else 'shade'
+stopifnot(mode %in% c('shade','full_sun'))
 root <- normalizePath(args[1]); weather <- normalizePath(args[2]); inputs <- normalizePath(args[3]); out <- normalizePath(args[4],mustWork=TRUE)
 d <- read.csv(weather); s <- jsonlite::fromJSON(inputs,simplifyVector=FALSE)$soil
 stopifnot(nrow(d)==485,all(complete.cases(d)))
@@ -11,9 +13,17 @@ porosity <- 1-avg("bdod")/2.65
 fc <- avg("wv0033")/100; wp <- avg("wv1500")/100
 stopifnot(0<wp,wp<fc,fc<porosity)
 setwd(root)
-source("initialisation/initialise_CAF2021_Turrialba_01_E_AC.R")
-# Inga species parameterization supplied by original CAF2021, original E case density retained as reference.
-params <- set_par_speciesT(1,"Inga",p.old=params)
+# Native E and PS cases share the original AC fertilizer treatment.
+# The PS case has no tree management; the shade case retains original density and Inga physiology.
+if(mode=="shade"){
+ source("initialisation/initialise_CAF2021_Turrialba_01_E_AC.R")
+ params <- set_par_speciesT(1,"Inga",p.old=params)
+}else{
+ source("initialisation/initialise_CAF2021_Turrialba_19_PS_AC.R")
+}
+density_indices <- match(paste0("TREEDENS0(",1:3,")"),names_params)
+stopifnot(!anyNA(density_indices))
+if(mode=="full_sun")stopifnot(all(params[density_indices]==0))
 stopifnot(all(c("WCST","FWCFC","FWCWP","ROOTD","LAT")%in%names_params))
 params <- set_par(c("WCST","FWCFC","FWCWP","ROOTD","LAT"),c(porosity,fc/porosity,wp/porosity,2,13.77175))
 # Original dry/wet thresholds retained subject to ordering; no fitting.
@@ -36,6 +46,7 @@ write.csv(data.frame(variable=outputNames,unit=outputUnits),file.path(out,"units
 saveRDS(list(output=x,parameters=setNames(params,names_params),weather=matrix_weather[seq_len(NDAYS),],units=outputUnits),file.path(out,"native.rds"))
 v<-c("Shade_f","harvDM_f_hay","Cabg_f","CabgT_f","WA_f","C_f","CT_f")
 metrics<-lapply(v,function(k){z<-x[,k];list(variable=k,unit=outputUnits[match(k,outputNames)],min=min(z),max=max(z),mean=mean(z),last=tail(z,1))})
-report<-list(model="CAF2021 v1.1",scope="SV05 reference soil and regional weather; Inga original species parameter scenario, reference initial density and management, not field inventory",days=NDAYS,variables=ncol(x),weather=basename(weather),soil=list(depth_m=2,porosity=porosity,field_capacity=fc,wilting_point=wp),metrics=metrics)
+if(mode=="full_sun")stopifnot(all(abs(x[,"Shade_f"])<1e-9),all(abs(x[,"CabgT_f"])<1e-9))
+report<-list(model="CAF2021 v1.1",scenario=mode,scope="Paired regional weather and SV05 reference soil; native E/PS reference management, not field inventory or a named full-sun pilot",initial_tree_density_per_ha=params[density_indices]*10000,days=NDAYS,variables=ncol(x),weather=basename(weather),soil=list(depth_m=2,porosity=porosity,field_capacity=fc,wilting_point=wp),metrics=metrics)
 jsonlite::write_json(report,file.path(out,"summary.json"),auto_unbox=TRUE,pretty=TRUE,digits=12)
 cat("SV05_CAF ",jsonlite::toJSON(report,auto_unbox=TRUE,digits=12),"\n",sep="")

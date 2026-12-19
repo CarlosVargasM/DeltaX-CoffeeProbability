@@ -1,0 +1,91 @@
+name: SV05 paired native shade and full-sun scenarios
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sv05-model-sun-comparison.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [caf2021, dynacof]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify archived weather inputs (no new acquisition)
+        run: |
+          python - <<'PY'
+          import csv, datetime, hashlib, json
+          from pathlib import Path
+          config=json.loads(Path("data/sv05-agronomy-inputs.json").read_text())
+          for s in config["weather"]["scenarios"]:
+              f=Path("data/sv05-weather-archive")/s["daily_file"]
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==s["daily_sha256"], f
+              with f.open(newline="") as h: rows=list(csv.DictReader(h))
+              start=datetime.date(2025,1,1)
+              assert len(rows)==485
+              assert [r["date"] for r in rows]==[(start+datetime.timedelta(days=i)).isoformat() for i in range(485)]
+              print(f, len(rows), "verified archived rows")
+          PY
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install original CAF2021 and compile
+        if: matrix.model == 'caf2021'
+        run: |
+          sudo apt-get update && sudo apt-get install -y gfortran
+          Rscript -e 'install.packages("jsonlite")'
+          python models/prepare_caf2021.py > caf-source.log
+          root=$(find caf2021-reference/native -mindepth 1 -maxdepth 1 -type d -print -quit)
+          cd "$root"
+          gfortran -O3 -fPIC -fdefault-real-8 -c model/declare_parameters.f90 model/environment.f90 model/abovegroundres.f90 model/management.f90 model/tree.f90 model/shade.f90 model/scaling.f90 model/coffee.f90 model/belowgroundres.f90 model/soil.f90 model/set_params.f90 model/CAF2021.f90
+          gfortran -shared -o CAF2021.DLL declare_parameters.o environment.o abovegroundres.o management.o tree.o shade.o scaling.o coffee.o belowgroundres.o soil.o set_params.o CAF2021.o
+      - name: Install pinned upstream DynACof
+        if: matrix.model == 'dynacof'
+        run: |
+          sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff-dev libjpeg-dev
+          git clone https://github.com/VEZY/DynACof.git /tmp/dynacof-native
+          git -C /tmp/dynacof-native checkout --detach dbe67964825edffda1b42b4de2f05d38f37eedbe
+          Rscript -e 'install.packages(c("remotes","jsonlite")); remotes::install_deps("/tmp/dynacof-native",dependencies=NA,upgrade="never")'
+          R CMD INSTALL /tmp/dynacof-native
+      - name: Execute paired shade and full sun on two archived weather cells
+        env:
+          MODEL: ${{ matrix.model }}
+        run: |
+          set -eu
+          for weather in data/sv05-weather-archive/*.csv; do
+            for mode in shade full_sun; do
+              out="evidence/$MODEL/$(basename "$weather" .csv)/$mode"
+              mkdir -p "$out"
+              if [ "$MODEL" = caf2021 ]; then
+                root=$(find caf2021-reference/native -mindepth 1 -maxdepth 1 -type d -print -quit)
+                Rscript models/run_sv05_caf2021.R "$root" "$weather" data/sv05-agronomy-inputs.json "$out" "$mode"
+              else
+                Rscript models/run_sv05_dynacof.R "$weather" data/sv05-agronomy-inputs.json "$out" "$mode"
+              fi
+            done
+          done
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          root=Path("evidence")/os.environ["MODEL"]
+          summaries=[json.loads(p.read_text()) for p in sorted(root.glob("*/*/summary.json"))]
+          assert len(summaries)==4
+          assert all(x["days"]==485 for x in summaries)
+          assert {x["scenario"] for x in summaries}=={"shade","full_sun"}
+          assert len({x["weather"] for x in summaries})==2
+          result={"status":"native_scenario_execution_passed","scope":"SV05 regional reference; no observed full-sun pilot, not calibrated; no new satellite acquisition","runs":summaries}
+          (root/"comparison.json").write_text(json.dumps(result,indent=2,allow_nan=False))
+          print("PAIRED_NATIVE_COMPARISON",json.dumps(result,allow_nan=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sv05-paired-${{ matrix.model }}
+          path: evidence/
+          if-no-files-found: warn

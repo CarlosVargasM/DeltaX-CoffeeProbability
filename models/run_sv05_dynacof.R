@@ -1,4 +1,4 @@
-args<-commandArgs(TRUE);stopifnot(length(args)==3)
+args<-commandArgs(TRUE);stopifnot(length(args)%in%c(3L,4L));mode<-if(length(args)==4L)args[4]else "shade";stopifnot(mode%in%c("shade","full_sun"))
 weather<-normalizePath(args[1]);inputs<-normalizePath(args[2]);out<-normalizePath(args[3],mustWork=TRUE)
 library(DynACof);Sys.setenv(TZ="UTC")
 d<-read.csv(weather);s<-jsonlite::fromJSON(inputs,simplifyVector=FALSE)$soil
@@ -16,10 +16,11 @@ writeLines('site <- function(){ x<-DynACof::site(); x$Location<-"SV-05 reference
 writeLines(sprintf('soil <- function(){ x<-DynACof::soil(); x$TotalDepth<-2; x$Wm1<-%.12f; x$Wm2<-%.12f; x$Wm3<-%.12f; x$Wf1<-%.12f; x$Wf2<-%.12f; x$Wf3<-%.12f; x$EWMtot<-%.12f; x$PoreFrac<-%.12f; x }',wp[1],wp[2],wp[3],fc[1],fc[2],fc[3],sum(fc-wp),porosity),file.path(p,"3-Soil.R"))
 # Model original Caturra/Erythrina scenario, not a claimed SV05 cultivar/species inventory.
 # Set simulation age interval 1-2 to avoid default seq(1,41,length.out=2) across two calendar years.
-writeLines('coffee <- function(){ x<-DynACof::coffee(); x$AgeCoffeeMin<-1; x$AgeCoffeeMax<-2; x$Height_Coffee<-2.16; x }',file.path(p,"4-Coffee.R"))
+coffee_code <- if(mode=="shade") 'coffee <- function(){ x<-DynACof::coffee(); x$AgeCoffeeMin<-1; x$AgeCoffeeMax<-2; x$Height_Coffee<-2.16; x }' else 'coffee <- function(){ x<-DynACof::coffee(); x$AgeCoffeeMin<-1; x$AgeCoffeeMax<-2; x$Height_Coffee<-2.16; x$Shade<-0; x$ShadeType<-5; x }'
+writeLines(coffee_code,file.path(p,"4-Coffee.R"))
 writeLines('Tree <- function(){ DynACof::Tree() }',file.path(p,"5-Tree.R"))
 period<-as.POSIXct(c("2025-01-01","2026-04-30"),tz="UTC")
-res<-DynACof::DynACof(Period=period,WriteIt=FALSE,parallel=FALSE,Inpath=p,FileName=list(Site="1-Site.R",Meteo="2-Meteorology.txt",Soil="3-Soil.R",Coffee="4-Coffee.R",Tree="5-Tree.R"))
+res<-DynACof::DynACof(Period=period,WriteIt=FALSE,parallel=FALSE,Inpath=p,FileName=list(Site="1-Site.R",Meteo="2-Meteorology.txt",Soil="3-Soil.R",Coffee="4-Coffee.R",Tree=if(mode=="shade")"5-Tree.R" else NULL))
 x<-as.data.frame(res$Sim)
 stopifnot(nrow(x)==485,all(c("GPP","NPP","LAI","W_tot")%in%names(x)),abs(res$Parameters$Wf1-fc[1])<1e-6,abs(res$Parameters$Latitude-13.77175)<1e-6)
 v<-c("GPP","NPP","LAI","W_tot","LAI_Tree","Stocking_Tree","Harvest_Fruit","Harvest_Maturity")
@@ -43,6 +44,7 @@ metrics<-lapply(intersect(v,names(x)),function(k){
 })
 write.csv(data.frame(date=d$date,x,check.names=FALSE),file.path(out,"daily.csv"),row.names=FALSE)
 saveRDS(res,file.path(out,"native.rds"))
-report<-list(model="DynACof 1.5.1",scope="SV05 regional weather and reference soil; original Aquiares Caturra/Erythrina physiology and management as explicit scenario; CO2=400 ppm from original CAF2021 CO2A parameter, not local measurement; plant reference height 2.16m; not local inventory",days=nrow(x),variables=ncol(x),weather=basename(weather),soil=list(depth_m=2,layers_mm=c(300,700,1000),field_capacity_mm=fc,wilting_point_mm=wp,porosity=porosity),metrics=metrics)
+if(mode=="full_sun")stopifnot(identical(res$Parameters$Tree_Species,"No_Shade"),all(x$LAI_Tree==0),all(x$Stocking_Tree==0))
+report<-list(model="DynACof 1.5.1",scenario=mode,scope="Paired regional weather and SV05 reference soil; original Aquiares Caturra/Erythrina reference (shade) or native No_Shade (full sun), not field inventory or a named full-sun pilot; CO2 400 ppm reference; height 2.16 m",days=nrow(x),variables=ncol(x),weather=basename(weather),soil=list(depth_m=2,layers_mm=c(300,700,1000),field_capacity_mm=fc,wilting_point_mm=wp,porosity=porosity),metrics=metrics)
 jsonlite::write_json(report,file.path(out,"summary.json"),auto_unbox=TRUE,pretty=TRUE,digits=12)
 cat("SV05_DYNACOF ",jsonlite::toJSON(report,auto_unbox=TRUE,digits=12),"\n",sep="")
