@@ -1,0 +1,332 @@
+{
+  "territory": "SV-05",
+  "scope": "Regional reference weather and soil, shade and full sun model scenarios; no named full-sun pilot or observed/cooperative-wide estimates",
+  "period": [
+    "2025-01-01",
+    "2026-04-30"
+  ],
+  "weather_run": 50120935237,
+  "execution_run": 50494215181,
+  "artifact_id": 17312521300,
+  "artifact_sha256": "23ae83dee3b5721a6c44b2a87985be4f5381d6e2c35fba87d7e9dfeadae59b6a",
+  "original_revision": "e752e2024c420cb1f4518fcfc29010fa65670afd",
+  "verification": "Independent Python CSV check: artifact SHA-256, dates, row and column counts, all CAF values finite, selected DynACof continuous metrics finite, all summary statistics recomputed, no-tree outputs zero in full sun, Harvest_Fruit NA reconciled with Date_harvest; native RDS retained and hashed but not separately decoded",
+  "results": [
+    {
+      "model": "CAF2021 v1.1",
+      "scenario": "full_sun",
+      "scope": "Paired regional weather and SV05 reference soil; native E/PS reference management, not field inventory or a named full-sun pilot",
+      "initial_tree_density_per_ha": [
+        0,
+        0,
+        0
+      ],
+      "days": 485,
+      "variables": 172,
+      "weather": "sv05-weather-13.500,-88.125.csv",
+      "soil": {
+        "depth_m": 2,
+        "porosity": 0.5582075471698,
+        "field_capacity": 0.329525,
+        "wilting_point": 0.25185
+      },
+      "metrics": [
+        {
+          "variable": "Shade_f",
+          "unit": "(-)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "harvDM_f_hay",
+          "unit": "(kgDM ha-1 y-1)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "Cabg_f",
+          "unit": "(kgC m-2)",
+          "min": 0.08876796447857,
+          "max": 0.2324921948778,
+          "mean": 0.1525676466223,
+          "last": 0.2250234742496
+        },
+        {
+          "variable": "CabgT_f",
+          "unit": "(kgC m-2)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "WA_f",
+          "unit": "(mm)",
+          "min": 400.792611863711,
+          "max": 659.05,
+          "mean": 527.167341617406,
+          "last": 509.104143331007
+        },
+        {
+          "variable": "C_f",
+          "unit": "(kgC m-2)",
+          "min": 0.1310624067296,
+          "max": 0.4848694910991,
+          "mean": 0.2858244532398,
+          "last": 0.4463729647394
+        },
+        {
+          "variable": "CT_f",
+          "unit": "(kgC m-2)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        }
+      ],
+      "daily_csv_sha256": "6e34910a22f7f7b5a124f07f475b38160afda81b4dbe7b6ffd7a63a9912c65d2",
+      "native_rds_sha256": "9b80980bd4523390552631e4ebcafa27ea7b14f0bf206f7e1b41d5d173f87e9e"
+    },
+    {
+      "model": "CAF2021 v1.1",
+      "scenario": "shade",
+      "scope": "Paired regional weather and SV05 reference soil; native E/PS reference management, not field inventory or a named full-sun pilot",
+      "initial_tree_density_per_ha": [
+        700,
+        0,
+        0
+      ],
+      "days": 485,
+      "variables": 172,
+      "weather": "sv05-weather-13.500,-88.125.csv",
+      "soil": {
+        "depth_m": 2,
+        "porosity": 0.5582075471698,
+        "field_capacity": 0.329525,
+        "wilting_point": 0.25185
+      },
+      "metrics": [
+        {
+          "variable": "Shade_f",
+          "unit": "(-)",
+          "min": 0.03035241187263,
+          "max": 0.104347385676,
+          "mean": 0.05977181870728,
+          "last": 0.0663481862067
+        },
+        {
+          "variable": "harvDM_f_hay",
+          "unit": "(kgDM ha-1 y-1)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "Cabg_f",
+          "unit": "(kgC m-2)",
+          "min": 0.08969154353447,
+          "max": 0.2331152923564,
+          "mean": 0.1533375717186,
+          "last": 0.2291899413369
+        },
+        {
+          "variable": "CabgT_f",
+          "unit": "(kgC m-2)",
+          "min": 0.02015087306192,
+          "max": 0.05785931306947,
+          "mean": 0.036749085091,
+          "last": 0.0533730512532
+        },
+        {
+          "variable": "WA_f",
+          "unit": "(mm)",
+          "min": 410.318017553379,
+          "max": 659.056689219707,
+          "mean": 530.221673550359,
+          "last": 513.772416115741
+        },
+        {
+          "variable": "C_f",
+          "unit": "(kgC m-2)",
+          "min": 0.133888297435,
+          "max": 0.4852863076375,
+          "mean": 0.2875254440156,
+          "last": 0.4547138011433
+        },
+        {
+          "variable": "CT_f",
+          "unit": "(kgC m-2)",
+          "min": 0.02801638204315,
+          "max": 0.08309763772252,
+          "mean": 0.05305857594426,
+          "last": 0.07970133035717
+        }
+      ],
+      "daily_csv_sha256": "fea9f8be7b20e28353cc4227db90d0869750b8a5ccc93c3b2c6c047e36de3e9e",
+      "native_rds_sha256": "253df13e9b8d5170832a8d9d3d2bc845e343b8e48e523637fa8c81c2bf36d0c7"
+    },
+    {
+      "model": "CAF2021 v1.1",
+      "scenario": "full_sun",
+      "scope": "Paired regional weather and SV05 reference soil; native E/PS reference management, not field inventory or a named full-sun pilot",
+      "initial_tree_density_per_ha": [
+        0,
+        0,
+        0
+      ],
+      "days": 485,
+      "variables": 172,
+      "weather": "sv05-weather-14.000,-88.125.csv",
+      "soil": {
+        "depth_m": 2,
+        "porosity": 0.5582075471698,
+        "field_capacity": 0.329525,
+        "wilting_point": 0.25185
+      },
+      "metrics": [
+        {
+          "variable": "Shade_f",
+          "unit": "(-)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "harvDM_f_hay",
+          "unit": "(kgDM ha-1 y-1)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "Cabg_f",
+          "unit": "(kgC m-2)",
+          "min": 0.0905151220805,
+          "max": 0.2690133399275,
+          "mean": 0.1624563758493,
+          "last": 0.2690133399275
+        },
+        {
+          "variable": "CabgT_f",
+          "unit": "(kgC m-2)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "WA_f",
+          "unit": "(mm)",
+          "min": 431.37245721444,
+          "max": 659.05,
+          "mean": 545.344558474138,
+          "last": 525.047782784259
+        },
+        {
+          "variable": "C_f",
+          "unit": "(kgC m-2)",
+          "min": 0.1359397511025,
+          "max": 0.5392300744962,
+          "mean": 0.3073606076323,
+          "last": 0.5392300744962
+        },
+        {
+          "variable": "CT_f",
+          "unit": "(kgC m-2)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        }
+      ],
+      "daily_csv_sha256": "7892d4b8f727de23fe51234b12b5818656cd74aadb3001baadb58572ff93f6d3",
+      "native_rds_sha256": "9e8c43ffe325bf3813b9d141447697bb8c882ab8a0ad30e3034ff399b649c7e6"
+    },
+    {
+      "model": "CAF2021 v1.1",
+      "scenario": "shade",
+      "scope": "Paired regional weather and SV05 reference soil; native E/PS reference management, not field inventory or a named full-sun pilot",
+      "initial_tree_density_per_ha": [
+        700,
+        0,
+        0
+      ],
+      "days": 485,
+      "variables": 172,
+      "weather": "sv05-weather-14.000,-88.125.csv",
+      "soil": {
+        "depth_m": 2,
+        "porosity": 0.5582075471698,
+        "field_capacity": 0.329525,
+        "wilting_point": 0.25185
+      },
+      "metrics": [
+        {
+          "variable": "Shade_f",
+          "unit": "(-)",
+          "min": 0.03418915214617,
+          "max": 0.1043729542633,
+          "mean": 0.06282354630414,
+          "last": 0.07457211003974
+        },
+        {
+          "variable": "harvDM_f_hay",
+          "unit": "(kgDM ha-1 y-1)",
+          "min": 0,
+          "max": 0,
+          "mean": 0,
+          "last": 0
+        },
+        {
+          "variable": "Cabg_f",
+          "unit": "(kgC m-2)",
+          "min": 0.09165673915678,
+          "max": 0.2682814006586,
+          "mean": 0.1626621531977,
+          "last": 0.2682814006586
+        },
+        {
+          "variable": "CabgT_f",
+          "unit": "(kgC m-2)",
+          "min": 0.02099716300351,
+          "max": 0.0577329329778,
+          "mean": 0.03744222180867,
+          "last": 0.05539604460481
+        },
+        {
+          "variable": "WA_f",
+          "unit": "(mm)",
+          "min": 435.988208048259,
+          "max": 659.053591855824,
+          "mean": 547.206100830162,
+          "last": 530.307926920299
+        },
+        {
+          "variable": "C_f",
+          "unit": "(kgC m-2)",
+          "min": 0.1393812916111,
+          "max": 0.5372655219771,
+          "mean": 0.3078408303861,
+          "last": 0.5372655219771
+        },
+        {
+          "variable": "CT_f",
+          "unit": "(kgC m-2)",
+          "min": 0.02801632638083,
+          "max": 0.08275930101135,
+          "mean": 0.05378779681575,
+          "last": 0.08207837039518
+        }
+      ],
+      "daily_csv_sha256": "334ad48d397365719dbf16e73be3b8cb561ba97d762df59485cb5bc92514f766",
+      "native_rds_sha256": "7d634940818968905857f7a0c7b1d90f884804424478473b84f8b87800f9d8d9"
+    }
+  ]
+}

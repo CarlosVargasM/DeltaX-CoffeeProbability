@@ -46,7 +46,9 @@
       },
       "license": "Unconfirmed; source archive has no LICENSE file; do not redistribute upstream code",
       "paired_scenario_run": 50494215181,
-      "paired_scenario_status": "started; not yet verified"
+      "paired_scenario_status": "success_native_execution_and_independent_daily_csv_verification",
+      "paired_scenario_path": "data/sv05-caf2021-paired-simulation.json",
+      "paired_scenario_artifact_id": 17312521300
     },
     {
       "id": "embrapa_2025",
@@ -94,7 +96,9 @@
         "artifact_id": 17124966575
       },
       "paired_scenario_run": 50494215181,
-      "paired_scenario_status": "started; not yet verified"
+      "paired_scenario_status": "success_native_execution_and_independent_daily_csv_verification",
+      "paired_scenario_path": "data/sv05-dynacof-paired-simulation.json",
+      "paired_scenario_artifact_id": 17312600518
     }
   ],
   "constraints": {
