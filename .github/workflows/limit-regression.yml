@@ -1,0 +1,41 @@
+name: Coffee limit regression
+on:
+  push:
+    paths:
+      - .github/workflows/limit-regression.yml
+      - app.mjs
+      - field.html
+      - growth_logistic.py
+      - test_growth_logistic.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest test_growth_logistic -v
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 >/tmp/server.log 2>&1 &
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import assert from 'node:assert/strict';
+          const b=await chromium.launch();
+          try {
+            const p=await b.newPage();
+            await p.goto('http://localhost:8765/field.html');
+            const csv='sitio,ph,humedad_pct,carbono_pct\n'+Array.from({length:501},(_,i)=>'SV-'+i+'-'+ 'x'.repeat(10000)+',6,20,2').join('\n');
+            assert.ok(Buffer.byteLength(csv)>5000000);
+            await p.locator('#file').setInputFiles({name:'test.csv',mimeType:'text/csv',buffer:Buffer.from(csv)});
+            await p.locator('#source-reference').fill('r'.repeat(1020));
+            assert.equal((await p.locator('#source-reference').inputValue()).length,1020);
+            await p.locator('form button').click();
+            await p.waitForFunction(()=>document.querySelector('tbody').rows.length===501);
+            assert.equal(await p.locator('#download').isEnabled(),true);
+            await p.waitForFunction(()=>!document.querySelector('#receipt').disabled);
+            console.log('CSV bytes',Buffer.byteLength(csv),'rows',501,'reference length',1020);
+          } finally {await b.close()}
+          JS
