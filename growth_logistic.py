@@ -23,14 +23,14 @@ PARAMETERS={
 WEEKS=(24,218)
 def forward(weeks,params):
     a,b,c=params
-    if not isfinite(weeks) or not WEEKS[0]<=weeks<=WEEKS[1]:raise ValueError("Outside study observation window")
+    if not isfinite(weeks) or weeks<0:raise ValueError("Weeks since establishment must be nonnegative")
     return a/(1+exp(-(weeks-b)/c))
 def inverse(value,params):
     a,b,c=params
     if not isfinite(value) or not 0<value<a:return None
     t=b+c*log(value/(a-value))
-    if not WEEKS[0]-1e-9<=t<=WEEKS[1]+1e-9:return None
-    return min(WEEKS[1],max(WEEKS[0],t))
+    if t < -1e-9:return None
+    return max(0,t)
 def estimate(*,height_m=None,basal_diameter_cm=None,cultivation="unknown",pruning_status="unknown"):
     if cultivation not in ("shade","full_sun","unknown"):raise ValueError("Unknown cultivation")
     # PS1 nominal full sun was influenced by adjacent C canopy in the trial; separate from PS2.
@@ -42,6 +42,10 @@ def estimate(*,height_m=None,basal_diameter_cm=None,cultivation="unknown",prunin
         group="full_sun" if key.startswith("PS2") else "partial_shade" if key.startswith("PS1") else "shade"
         if cultivation!="unknown" and group!=cultivation and not (cultivation=="shade" and group=="partial_shade"):continue
         row={"treatment":key,"cultivation":group,"height_weeks":inverse(height_m,h) if height_m is not None else None,"diameter_weeks":inverse(basal_diameter_cm,d) if basal_diameter_cm is not None else None}
-        if supplied and all(row["height_weeks" if k=="height_m" else "diameter_weeks"] is not None for k in supplied):rows.append(row)
+        if supplied and all(row["height_weeks" if k=="height_m" else "diameter_weeks"] is not None for k in supplied):
+            for k in ("height_weeks","diameter_weeks"):
+                t=row[k]
+                row[k+"_basis"]=None if t is None else "within_study_window" if WEEKS[0]-1e-9<=t<=WEEKS[1]+1e-9 else "extrapolated"
+            rows.append(row)
     ages=[r[k] for r in rows for k in ("height_weeks","diameter_weeks") if r[k] is not None]
-    return {"status":"published_scenario_uncalibrated" if ages else "no_in_range_measurement","scenarios":rows,"age_min_weeks":min(ages) if ages else None,"age_max_weeks":max(ages) if ages else None,"range_type":"treatment_and_measurement_scenario_envelope_not_confidence_interval","history_warning":history_warning,"chronological_age_confirmed":False,"locally_validated":False,"reference_variety":"Esperanza L4A5","source":"10.3390/agriculture14101723","study_weeks":list(WEEKS)}
+    return {"status":("extrapolated_scenario_uncalibrated" if any(t<WEEKS[0]-1e-9 or t>WEEKS[1]+1e-9 for t in ages) else "published_scenario_uncalibrated") if ages else "no_valid_solution","scenarios":rows,"age_min_weeks":min(ages) if ages else None,"age_max_weeks":max(ages) if ages else None,"range_type":"treatment_and_measurement_scenario_envelope_not_confidence_interval","history_warning":history_warning,"chronological_age_confirmed":False,"locally_validated":False,"reference_variety":"Esperanza L4A5","source":"10.3390/agriculture14101723","study_weeks":list(WEEKS)}
