@@ -32,6 +32,11 @@ class CoffeeDataTest(unittest.TestCase):
                 self.assertIsNone(r["classified_ha"])
                 self.assertIsNone(r["threshold"])
 
+    def test_archive_panel_states_its_candidate_geometry(self):
+        page = (pathlib.Path(__file__).resolve().parents[1] / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="sv05Scope" role="note"', page)
+        self.assertIn("set('sv05Scope','Observaciones y celdas calculadas sobre parcelas candidatas", page)
+
 
 if __name__ == "__main__":
     unittest.main()
