@@ -1,8 +1,12 @@
 name: Central territorial execution
 on:
   workflow_dispatch:
+    inputs:
+      territory:
+        description: Territory of the DeltaX-MRV master; the first cooperative when empty
+        type: string
   push:
-    paths: ['.github/workflows/central-territorial.yml']
+    paths: ['.github/workflows/central-territorial.yml', 'central_archive.py']
 permissions:
   contents: read
 jobs:
@@ -13,13 +17,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Query existing central services
+      - name: Read the central results
         env:
           DELTAX_MRV_API: ${{ secrets.DELTAX_MRV_API || vars.DELTAX_MRV_API }}
           DELTAX_EARTHENGINE_API: ${{ secrets.DELTAX_EARTHENGINE_API || vars.DELTAX_EARTHENGINE_API }}
+          TERRITORY: ${{ inputs.territory }}
         run: |
-          python -m py_compile central_archive.py
-          python central_archive.py --territory SV-05 --ee-source s2_l2 --output private-inputs
+          TERRITORY="${TERRITORY:-$(curl -fsS https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/main/engine/DeltaX-Master-Cooperatives.json | jq -r '.[0].id')}"
+          python central_archive.py --territory "$TERRITORY" --ee-source s2_l2 --output private-inputs
       - name: Report available indicators without exposing raw records
         run: |
           python - <<'PY'

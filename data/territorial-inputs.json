@@ -10,7 +10,6 @@
       "scope": "full_cooperative",
       "source": "CarlosVargasM/DeltaX-MRV/engine/DeltaX-Master-Cooperatives.json",
       "observations": [],
-      "excluded_scope": "PILOT-10HA (purged; do not reuse)",
       "coffee_classified_ha": null,
       "density_per_ha": null,
       "coffee_height_m": null,
