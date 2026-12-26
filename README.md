@@ -17,7 +17,7 @@ Terminal independiente para detectar superficies de café, consultar su evoluci�
 
 La superficie por umbral es una clasificación del modelo, no un inventario de plantas. La suma de probabilidad por área no representa fracción física de cultivo medida. No se extrapola a zonas sin cobertura. No se crean registros ficticios.
 
-Estado: inicialización; integración central, validación territorial y publicación de resultados reales por completar. Descargas pausadas.
+Estado (2026-12-26): publicada la probabilidad media de SV-05 en sus 645 parcelas candidatas, casi nula en los cuatro años. Esas parcelas no son el límite de la cooperativa, así que el valor no describe sus cafetales. Faltan los límites reales, un umbral validado y los demás territorios. Descargas pausadas.
 
 ## Demostración comparativa autorizada (2026-12-16)
 - San Carlos Dos (El Salvador; ID según maestro canónico): café bajo sombra; distinguir cafetos de árboles de sombra. Representar cafetos y dosel superior como clases independientes; no convertir máximos de árboles de sombra en conteo de cafetos.
