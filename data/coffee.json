@@ -1,0 +1,93 @@
+{
+ "attribution": "Produced by Google for the Forest Data Partnership",
+ "source": "https://developers.google.com/earth-engine/datasets/catalog/projects_forestdatapartnership_assets_coffee_model_2026a",
+ "model": "2026a",
+ "license": "CC BY 4.0",
+ "asset": "projects/forestdatapartnership/assets/coffee/model_2026a",
+ "generated_at": "2026-12-26T10:17:28+00:00",
+ "run_url": "https://github.com/CarlosVargasM/DeltaX-EarthEngine/actions/runs/51933468810",
+ "resolution_m": 10,
+ "method": "Area-weighted mean of the annual probability on the native grid; no threshold applied.",
+ "geometry_source": "https://github.com/CarlosVargasM/DeltaX-MRV/blob/2415d194328c5d83bed2d82973fe0ade2808cc4f/engine/DeltaX-Master-Geometries.json",
+ "scope_note": "FTW 2e candidate parcels; not the boundary of the cooperative.",
+ "available": {
+  "2018": {
+   "crs": [
+    "EPSG:4326"
+   ],
+   "images": 2
+  },
+  "2020": {
+   "crs": [
+    "EPSG:4326"
+   ],
+   "images": 2
+  },
+  "2022": {
+   "crs": [
+    "EPSG:4326"
+   ],
+   "images": 2
+  },
+  "2024": {
+   "crs": [
+    "EPSG:4326"
+   ],
+   "images": 2
+  }
+ },
+ "records": [
+  {
+   "country": "SV",
+   "id": "SV-05",
+   "year": 2018,
+   "observed_ha": 488.0828,
+   "coverage_pct": 100.0,
+   "probability_mean": 5.7e-05,
+   "classified_ha": null,
+   "threshold": null,
+   "geometry_scope": "ftw_candidate_parcels_not_cooperative_boundary",
+   "geometry_sha256": "aa0e434af7b8e8dc2a372fc91d3f8cf41f967f2a34638a795cd6792c6e996628",
+   "parcel_count": 645
+  },
+  {
+   "country": "SV",
+   "id": "SV-05",
+   "year": 2020,
+   "observed_ha": 488.0828,
+   "coverage_pct": 100.0,
+   "probability_mean": 9.8e-05,
+   "classified_ha": null,
+   "threshold": null,
+   "geometry_scope": "ftw_candidate_parcels_not_cooperative_boundary",
+   "geometry_sha256": "aa0e434af7b8e8dc2a372fc91d3f8cf41f967f2a34638a795cd6792c6e996628",
+   "parcel_count": 645
+  },
+  {
+   "country": "SV",
+   "id": "SV-05",
+   "year": 2022,
+   "observed_ha": 488.0828,
+   "coverage_pct": 100.0,
+   "probability_mean": 0.000631,
+   "classified_ha": null,
+   "threshold": null,
+   "geometry_scope": "ftw_candidate_parcels_not_cooperative_boundary",
+   "geometry_sha256": "aa0e434af7b8e8dc2a372fc91d3f8cf41f967f2a34638a795cd6792c6e996628",
+   "parcel_count": 645
+  },
+  {
+   "country": "SV",
+   "id": "SV-05",
+   "year": 2024,
+   "observed_ha": 488.0828,
+   "coverage_pct": 100.0,
+   "probability_mean": 0.000378,
+   "classified_ha": null,
+   "threshold": null,
+   "geometry_scope": "ftw_candidate_parcels_not_cooperative_boundary",
+   "geometry_sha256": "aa0e434af7b8e8dc2a372fc91d3f8cf41f967f2a34638a795cd6792c6e996628",
+   "parcel_count": 645
+  }
+ ]
+}
