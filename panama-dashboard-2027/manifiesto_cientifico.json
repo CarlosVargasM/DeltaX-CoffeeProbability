@@ -1,0 +1,42 @@
+[
+ {
+  "archivo": "consumo/variables_cafe.py",
+  "bytes": 2984,
+  "sha256": "c05158ee2fd2b0e63a70a08fb8a6537939283710cd3f773cbf3fdf26f9ac257e"
+ },
+ {
+  "archivo": "datos/cientificos/README.md",
+  "bytes": 1532,
+  "sha256": "d1a69ce00338af1ab4e11ae3be80c52a572ab821463d248d53811deebb354758"
+ },
+ {
+  "archivo": "datos/cientificos/embrapa_48_modelos.csv",
+  "bytes": 1550,
+  "sha256": "733411fe18cc857b7e9dc353ff2e4111f48a4707525da6ba72f5ca45fc229792"
+ },
+ {
+  "archivo": "datos/cientificos/embrapa_originales_en_deltax.csv",
+  "bytes": 122034,
+  "sha256": "caf09aae29f8e94f624918f7c07dbf6a40ff9ac69bbac8731ba97d85c06303b5"
+ },
+ {
+  "archivo": "datos/cientificos/embrapa_prueba_el_salvador.json",
+  "bytes": 38699,
+  "sha256": "aa81890228ffceaf65681569d4ced8bd470272c19563ddb907b7f2ca18b0009f"
+ },
+ {
+  "archivo": "datos/cientificos/metadatos.json",
+  "bytes": 3047,
+  "sha256": "0cacaba1cce4a403232694f40d401b027761b6c1e7d4392ee8a6256a5f600494"
+ },
+ {
+  "archivo": "programas/embrapa_adaptacion.py",
+  "bytes": 6093,
+  "sha256": "57814f495efa8438db9881fc5871ca36ca36f593462406cebd27b7a08e1fc3fc"
+ },
+ {
+  "archivo": "programas/embrapa_en_salvador.R",
+  "bytes": 1976,
+  "sha256": "265426bf90242dfdbc68403611eeaf866d5665625e922709e4798db75ea3af4f"
+ }
+]

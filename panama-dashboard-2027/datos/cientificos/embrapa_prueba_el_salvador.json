@@ -1,0 +1,2753 @@
+{
+ "niveles": {
+  "1": {
+   "clases": [
+    "antropica",
+    "nativa"
+   ],
+   "muestras": [
+    567,
+    217
+   ],
+   "mensual": {
+    "acierto": 0.9643,
+    "kappa": 0.911,
+    "kappa_rango": [
+     0.868,
+     0.953
+    ],
+    "por_clase": [
+     0.976,
+     0.932
+    ],
+    "equilibrado": 0.954
+   },
+   "por_fecha": {
+    "acierto": 0.9643,
+    "kappa": 0.911,
+    "kappa_rango": [
+     0.855,
+     0.957
+    ],
+    "por_clase": [
+     0.975,
+     0.935
+    ],
+    "equilibrado": 0.955
+   },
+   "umbral": 0.347,
+   "territorios": {
+    "PA-ANCON-01": {
+     "giro0": {
+      "dentro": 0.914,
+      "clases": {
+       "antropica": 0.431,
+       "nativa": 0.569
+      },
+      "mediana": 0.2
+     },
+     "giro6": {
+      "dentro": 0.724,
+      "clases": {
+       "antropica": 0.603,
+       "nativa": 0.397
+      },
+      "mediana": 0.27
+     }
+    },
+    "PA-BIOMUSEO-01": {
+     "giro0": {
+      "dentro": 0.462,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.37
+     },
+     "giro6": {
+      "dentro": 0.231,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.4
+     }
+    },
+    "PA-PNM-01": {
+     "giro0": {
+      "dentro": 0.898,
+      "clases": {
+       "antropica": 0.488,
+       "nativa": 0.512
+      },
+      "mediana": 0.2
+     },
+     "giro6": {
+      "dentro": 0.789,
+      "clases": {
+       "antropica": 0.741,
+       "nativa": 0.259
+      },
+      "mediana": 0.23
+     }
+    },
+    "SV-01": {
+     "giro0": {
+      "dentro": 0.029,
+      "clases": {
+       "antropica": 0.993,
+       "nativa": 0.007
+      },
+      "mediana": 0.51
+     },
+     "giro6": {
+      "dentro": 0.613,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.33
+     }
+    },
+    "SV-02": {
+     "giro0": {
+      "dentro": 0.005,
+      "clases": {
+       "antropica": 0.995,
+       "nativa": 0.005
+      },
+      "mediana": 0.59
+     },
+     "giro6": {
+      "dentro": 0.423,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.36
+     }
+    },
+    "SV-03": {
+     "giro0": {
+      "dentro": 0.011,
+      "clases": {
+       "antropica": 0.982,
+       "nativa": 0.018
+      },
+      "mediana": 0.64
+     },
+     "giro6": {
+      "dentro": 0.353,
+      "clases": {
+       "antropica": 0.997,
+       "nativa": 0.003
+      },
+      "mediana": 0.37
+     }
+    },
+    "SV-04": {
+     "giro0": {
+      "dentro": 0.005,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.65
+     },
+     "giro6": {
+      "dentro": 0.553,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.34
+     }
+    },
+    "SV-05": {
+     "giro0": {
+      "dentro": 0.017,
+      "clases": {
+       "antropica": 0.997,
+       "nativa": 0.003
+      },
+      "mediana": 0.56
+     },
+     "giro6": {
+      "dentro": 0.334,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.38
+     }
+    },
+    "SV-06": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 0.977,
+       "nativa": 0.023
+      },
+      "mediana": 0.54
+     },
+     "giro6": {
+      "dentro": 0.226,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.38
+     }
+    },
+    "SV-07": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.71
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.43
+     }
+    },
+    "SV-08": {
+     "giro0": {
+      "dentro": 0.009,
+      "clases": {
+       "antropica": 0.975,
+       "nativa": 0.025
+      },
+      "mediana": 0.61
+     },
+     "giro6": {
+      "dentro": 0.314,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.38
+     }
+    },
+    "SV-09": {
+     "giro0": {
+      "dentro": 0.151,
+      "clases": {
+       "antropica": 0.962,
+       "nativa": 0.038
+      },
+      "mediana": 0.56
+     },
+     "giro6": {
+      "dentro": 0.132,
+      "clases": {
+       "antropica": 0.943,
+       "nativa": 0.057
+      },
+      "mediana": 0.48
+     }
+    },
+    "SV-10": {
+     "giro0": {
+      "dentro": 0.027,
+      "clases": {
+       "antropica": 0.851,
+       "nativa": 0.149
+      },
+      "mediana": 0.52
+     },
+     "giro6": {
+      "dentro": 0.108,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.41
+     }
+    },
+    "SV-11": {
+     "giro0": {
+      "dentro": 0.08,
+      "clases": {
+       "antropica": 0.885,
+       "nativa": 0.115
+      },
+      "mediana": 0.58
+     },
+     "giro6": {
+      "dentro": 0.299,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.39
+     }
+    },
+    "SV-12": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.52
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.42
+     }
+    },
+    "SV-13": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 0.647,
+       "nativa": 0.353
+      },
+      "mediana": 0.52
+     },
+     "giro6": {
+      "dentro": 0.118,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.58
+     }
+    },
+    "SV-14": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 0.815,
+       "nativa": 0.185
+      },
+      "mediana": 0.6
+     },
+     "giro6": {
+      "dentro": 0.054,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.47
+     }
+    },
+    "SV-15": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.64
+     },
+     "giro6": {
+      "dentro": 0.323,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.38
+     }
+    },
+    "SV-16": {
+     "giro0": {
+      "dentro": 0.175,
+      "clases": {
+       "antropica": 0.975,
+       "nativa": 0.025
+      },
+      "mediana": 0.47
+     },
+     "giro6": {
+      "dentro": 0.15,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.61
+     }
+    },
+    "SV-17": {
+     "giro0": {
+      "dentro": 0.077,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.51
+     },
+     "giro6": {
+      "dentro": 0.333,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.37
+     }
+    },
+    "SV-18": {
+     "giro0": {
+      "dentro": 0.043,
+      "clases": {
+       "antropica": 0.993,
+       "nativa": 0.007
+      },
+      "mediana": 0.58
+     },
+     "giro6": {
+      "dentro": 0.241,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.4
+     }
+    },
+    "SV-19": {
+     "giro0": {
+      "dentro": 0.122,
+      "clases": {
+       "antropica": 0.805,
+       "nativa": 0.195
+      },
+      "mediana": 0.53
+     },
+     "giro6": {
+      "dentro": 0.244,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.48
+     }
+    },
+    "SV-20": {
+     "giro0": {
+      "dentro": 0.1,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.49
+     },
+     "giro6": {
+      "dentro": 0.6,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.32
+     }
+    },
+    "SV-21": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.63
+     },
+     "giro6": {
+      "dentro": 0.778,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.29
+     }
+    },
+    "SV-22": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.64
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.5
+     }
+    },
+    "SV-23": {
+     "giro0": {
+      "dentro": 0.036,
+      "clases": {
+       "antropica": 0.964,
+       "nativa": 0.036
+      },
+      "mediana": 0.58
+     },
+     "giro6": {
+      "dentro": 0.357,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.4
+     }
+    },
+    "SV-24": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 0.692,
+       "nativa": 0.308
+      },
+      "mediana": 0.5
+     },
+     "giro6": {
+      "dentro": 0.154,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.41
+     }
+    },
+    "SV-25": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.75
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "antropica": 1.0,
+       "nativa": 0.0
+      },
+      "mediana": 0.38
+     }
+    }
+   }
+  },
+  "2": {
+   "clases": [
+    "pastagem",
+    "perene",
+    "temporaria"
+   ],
+   "muestras": [
+    296,
+    218,
+    53
+   ],
+   "mensual": {
+    "acierto": 0.9212,
+    "kappa": 0.859,
+    "kappa_rango": [
+     0.802,
+     0.913
+    ],
+    "por_clase": [
+     0.965,
+     0.919,
+     0.686
+    ],
+    "equilibrado": 0.856
+   },
+   "por_fecha": {
+    "acierto": 0.9206,
+    "kappa": 0.858,
+    "kappa_rango": [
+     0.773,
+     0.907
+    ],
+    "por_clase": [
+     0.967,
+     0.92,
+     0.66
+    ],
+    "equilibrado": 0.849
+   },
+   "umbral": 0.363,
+   "territorios": {
+    "PA-ANCON-01": {
+     "giro0": {
+      "dentro": 0.379,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 1.0,
+       "temporaria": 0.0
+      },
+      "mediana": 0.38
+     },
+     "giro6": {
+      "dentro": 0.845,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 1.0,
+       "temporaria": 0.0
+      },
+      "mediana": 0.26
+     }
+    },
+    "PA-BIOMUSEO-01": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.154,
+       "perene": 0.308,
+       "temporaria": 0.538
+      },
+      "mediana": 0.43
+     },
+     "giro6": {
+      "dentro": 0.154,
+      "clases": {
+       "pastagem": 0.077,
+       "perene": 0.385,
+       "temporaria": 0.538
+      },
+      "mediana": 0.41
+     }
+    },
+    "PA-PNM-01": {
+     "giro0": {
+      "dentro": 0.602,
+      "clases": {
+       "pastagem": 0.006,
+       "perene": 0.97,
+       "temporaria": 0.024
+      },
+      "mediana": 0.33
+     },
+     "giro6": {
+      "dentro": 0.831,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.994,
+       "temporaria": 0.006
+      },
+      "mediana": 0.26
+     }
+    },
+    "SV-01": {
+     "giro0": {
+      "dentro": 0.007,
+      "clases": {
+       "pastagem": 0.007,
+       "perene": 0.0,
+       "temporaria": 0.993
+      },
+      "mediana": 0.68
+     },
+     "giro6": {
+      "dentro": 0.35,
+      "clases": {
+       "pastagem": 0.073,
+       "perene": 0.073,
+       "temporaria": 0.854
+      },
+      "mediana": 0.39
+     }
+    },
+    "SV-02": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.005,
+       "perene": 0.019,
+       "temporaria": 0.977
+      },
+      "mediana": 0.74
+     },
+     "giro6": {
+      "dentro": 0.225,
+      "clases": {
+       "pastagem": 0.061,
+       "perene": 0.047,
+       "temporaria": 0.892
+      },
+      "mediana": 0.43
+     }
+    },
+    "SV-03": {
+     "giro0": {
+      "dentro": 0.006,
+      "clases": {
+       "pastagem": 0.002,
+       "perene": 0.011,
+       "temporaria": 0.987
+      },
+      "mediana": 0.85
+     },
+     "giro6": {
+      "dentro": 0.18,
+      "clases": {
+       "pastagem": 0.091,
+       "perene": 0.226,
+       "temporaria": 0.682
+      },
+      "mediana": 0.43
+     }
+    },
+    "SV-04": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.86
+     },
+     "giro6": {
+      "dentro": 0.198,
+      "clases": {
+       "pastagem": 0.031,
+       "perene": 0.024,
+       "temporaria": 0.944
+      },
+      "mediana": 0.43
+     }
+    },
+    "SV-05": {
+     "giro0": {
+      "dentro": 0.001,
+      "clases": {
+       "pastagem": 0.027,
+       "perene": 0.006,
+       "temporaria": 0.966
+      },
+      "mediana": 0.72
+     },
+     "giro6": {
+      "dentro": 0.19,
+      "clases": {
+       "pastagem": 0.093,
+       "perene": 0.061,
+       "temporaria": 0.846
+      },
+      "mediana": 0.43
+     }
+    },
+    "SV-06": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.79
+     },
+     "giro6": {
+      "dentro": 0.09,
+      "clases": {
+       "pastagem": 0.06,
+       "perene": 0.105,
+       "temporaria": 0.835
+      },
+      "mediana": 0.45
+     }
+    },
+    "SV-07": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.98
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.48
+     }
+    },
+    "SV-08": {
+     "giro0": {
+      "dentro": 0.009,
+      "clases": {
+       "pastagem": 0.006,
+       "perene": 0.058,
+       "temporaria": 0.935
+      },
+      "mediana": 0.77
+     },
+     "giro6": {
+      "dentro": 0.092,
+      "clases": {
+       "pastagem": 0.145,
+       "perene": 0.123,
+       "temporaria": 0.732
+      },
+      "mediana": 0.47
+     }
+    },
+    "SV-09": {
+     "giro0": {
+      "dentro": 0.132,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.434,
+       "temporaria": 0.566
+      },
+      "mediana": 0.61
+     },
+     "giro6": {
+      "dentro": 0.226,
+      "clases": {
+       "pastagem": 0.151,
+       "perene": 0.377,
+       "temporaria": 0.472
+      },
+      "mediana": 0.52
+     }
+    },
+    "SV-10": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.64
+     },
+     "giro6": {
+      "dentro": 0.149,
+      "clases": {
+       "pastagem": 0.23,
+       "perene": 0.176,
+       "temporaria": 0.595
+      },
+      "mediana": 0.44
+     }
+    },
+    "SV-11": {
+     "giro0": {
+      "dentro": 0.034,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.092,
+       "temporaria": 0.908
+      },
+      "mediana": 0.62
+     },
+     "giro6": {
+      "dentro": 0.184,
+      "clases": {
+       "pastagem": 0.184,
+       "perene": 0.264,
+       "temporaria": 0.552
+      },
+      "mediana": 0.44
+     }
+    },
+    "SV-12": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.65
+     },
+     "giro6": {
+      "dentro": 0.32,
+      "clases": {
+       "pastagem": 0.16,
+       "perene": 0.04,
+       "temporaria": 0.8
+      },
+      "mediana": 0.4
+     }
+    },
+    "SV-13": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.92
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.706,
+       "temporaria": 0.294
+      },
+      "mediana": 0.51
+     }
+    },
+    "SV-14": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.84
+     },
+     "giro6": {
+      "dentro": 0.098,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.141,
+       "temporaria": 0.859
+      },
+      "mediana": 0.53
+     }
+    },
+    "SV-15": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.87
+     },
+     "giro6": {
+      "dentro": 0.07,
+      "clases": {
+       "pastagem": 0.04,
+       "perene": 0.154,
+       "temporaria": 0.805
+      },
+      "mediana": 0.47
+     }
+    },
+    "SV-16": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.025,
+       "temporaria": 0.975
+      },
+      "mediana": 0.72
+     },
+     "giro6": {
+      "dentro": 0.225,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.55,
+       "temporaria": 0.45
+      },
+      "mediana": 0.45
+     }
+    },
+    "SV-17": {
+     "giro0": {
+      "dentro": 0.026,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.66
+     },
+     "giro6": {
+      "dentro": 0.385,
+      "clases": {
+       "pastagem": 0.256,
+       "perene": 0.0,
+       "temporaria": 0.744
+      },
+      "mediana": 0.37
+     }
+    },
+    "SV-18": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.05,
+       "perene": 0.0,
+       "temporaria": 0.95
+      },
+      "mediana": 0.73
+     },
+     "giro6": {
+      "dentro": 0.184,
+      "clases": {
+       "pastagem": 0.092,
+       "perene": 0.064,
+       "temporaria": 0.844
+      },
+      "mediana": 0.42
+     }
+    },
+    "SV-19": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.146,
+       "temporaria": 0.854
+      },
+      "mediana": 0.77
+     },
+     "giro6": {
+      "dentro": 0.146,
+      "clases": {
+       "pastagem": 0.024,
+       "perene": 0.341,
+       "temporaria": 0.634
+      },
+      "mediana": 0.49
+     }
+    },
+    "SV-20": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.57
+     },
+     "giro6": {
+      "dentro": 0.6,
+      "clases": {
+       "pastagem": 0.5,
+       "perene": 0.0,
+       "temporaria": 0.5
+      },
+      "mediana": 0.35
+     }
+    },
+    "SV-21": {
+     "giro0": {
+      "dentro": 0.037,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.47
+     },
+     "giro6": {
+      "dentro": 0.185,
+      "clases": {
+       "pastagem": 0.111,
+       "perene": 0.111,
+       "temporaria": 0.778
+      },
+      "mediana": 0.43
+     }
+    },
+    "SV-22": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 1.0
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.41
+     }
+    },
+    "SV-23": {
+     "giro0": {
+      "dentro": 0.036,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.73
+     },
+     "giro6": {
+      "dentro": 0.179,
+      "clases": {
+       "pastagem": 0.071,
+       "perene": 0.036,
+       "temporaria": 0.893
+      },
+      "mediana": 0.42
+     }
+    },
+    "SV-24": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.077,
+       "perene": 0.0,
+       "temporaria": 0.923
+      },
+      "mediana": 0.56
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.692,
+       "perene": 0.0,
+       "temporaria": 0.308
+      },
+      "mediana": 0.57
+     }
+    },
+    "SV-25": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.89
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "pastagem": 0.0,
+       "perene": 0.0,
+       "temporaria": 1.0
+      },
+      "mediana": 0.49
+     }
+    }
+   }
+  },
+  "3": {
+   "clases": [
+    "cafe",
+    "silvicultura"
+   ],
+   "muestras": [
+    207,
+    30
+   ],
+   "mensual": {
+    "acierto": 0.9789,
+    "kappa": 0.899,
+    "kappa_rango": [
+     0.799,
+     1.0
+    ],
+    "por_clase": [
+     0.995,
+     0.867
+    ],
+    "equilibrado": 0.931
+   },
+   "por_fecha": {
+    "acierto": 0.9789,
+    "kappa": 0.899,
+    "kappa_rango": [
+     0.799,
+     1.0
+    ],
+    "por_clase": [
+     0.995,
+     0.867
+    ],
+    "equilibrado": 0.931
+   },
+   "umbral": 0.437,
+   "territorios": {
+    "PA-ANCON-01": {
+     "giro0": {
+      "dentro": 0.793,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.33
+     },
+     "giro6": {
+      "dentro": 0.966,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.26
+     }
+    },
+    "PA-BIOMUSEO-01": {
+     "giro0": {
+      "dentro": 0.308,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.56
+     },
+     "giro6": {
+      "dentro": 0.923,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.31
+     }
+    },
+    "PA-PNM-01": {
+     "giro0": {
+      "dentro": 0.572,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.41
+     },
+     "giro6": {
+      "dentro": 0.982,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.25
+     }
+    },
+    "SV-01": {
+     "giro0": {
+      "dentro": 0.007,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.02
+     },
+     "giro6": {
+      "dentro": 0.781,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.37
+     }
+    },
+    "SV-02": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.09
+     },
+     "giro6": {
+      "dentro": 0.437,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.48
+     }
+    },
+    "SV-03": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.21
+     },
+     "giro6": {
+      "dentro": 0.499,
+      "clases": {
+       "cafe": 0.995,
+       "silvicultura": 0.005
+      },
+      "mediana": 0.44
+     }
+    },
+    "SV-04": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.11
+     },
+     "giro6": {
+      "dentro": 0.389,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.47
+     }
+    },
+    "SV-05": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.0
+     },
+     "giro6": {
+      "dentro": 0.383,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.47
+     }
+    },
+    "SV-06": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.99
+     },
+     "giro6": {
+      "dentro": 0.308,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.48
+     }
+    },
+    "SV-07": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.9
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.69
+     }
+    },
+    "SV-08": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.99
+     },
+     "giro6": {
+      "dentro": 0.388,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.47
+     }
+    },
+    "SV-09": {
+     "giro0": {
+      "dentro": 0.245,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.71
+     },
+     "giro6": {
+      "dentro": 0.396,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.49
+     }
+    },
+    "SV-10": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.18
+     },
+     "giro6": {
+      "dentro": 0.446,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.44
+     }
+    },
+    "SV-11": {
+     "giro0": {
+      "dentro": 0.011,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.9
+     },
+     "giro6": {
+      "dentro": 0.632,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.4
+     }
+    },
+    "SV-12": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.09
+     },
+     "giro6": {
+      "dentro": 0.92,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.34
+     }
+    },
+    "SV-13": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.34
+     },
+     "giro6": {
+      "dentro": 0.529,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.41
+     }
+    },
+    "SV-14": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.06
+     },
+     "giro6": {
+      "dentro": 0.489,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.44
+     }
+    },
+    "SV-15": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.21
+     },
+     "giro6": {
+      "dentro": 0.579,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.41
+     }
+    },
+    "SV-16": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.11
+     },
+     "giro6": {
+      "dentro": 0.725,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.36
+     }
+    },
+    "SV-17": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.1
+     },
+     "giro6": {
+      "dentro": 0.487,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.48
+     }
+    },
+    "SV-18": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.07
+     },
+     "giro6": {
+      "dentro": 0.362,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.49
+     }
+    },
+    "SV-19": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.07
+     },
+     "giro6": {
+      "dentro": 0.439,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.45
+     }
+    },
+    "SV-20": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.19
+     },
+     "giro6": {
+      "dentro": 0.9,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.36
+     }
+    },
+    "SV-21": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.8
+     },
+     "giro6": {
+      "dentro": 0.667,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.43
+     }
+    },
+    "SV-22": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.95
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.63
+     }
+    },
+    "SV-23": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.11
+     },
+     "giro6": {
+      "dentro": 0.357,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.52
+     }
+    },
+    "SV-24": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.87
+     },
+     "giro6": {
+      "dentro": 0.077,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.48
+     }
+    },
+    "SV-25": {
+     "giro0": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 1.05
+     },
+     "giro6": {
+      "dentro": 0.0,
+      "clases": {
+       "cafe": 1.0,
+       "silvicultura": 0.0
+      },
+      "mediana": 0.46
+     }
+    }
+   }
+  }
+ },
+ "celdas": {
+  "PA-ANCON-01": [
+   77,
+   58,
+   20.3
+  ],
+  "PA-BIOMUSEO-01": [
+   18,
+   13,
+   21.3
+  ],
+  "PA-PNM-01": [
+   179,
+   166,
+   16.6
+  ],
+  "SV-01": [
+   218,
+   137,
+   24.0
+  ],
+  "SV-02": [
+   380,
+   213,
+   23.8
+  ],
+  "SV-03": [
+   764,
+   623,
+   23.2
+  ],
+  "SV-04": [
+   557,
+   414,
+   24.0
+  ],
+  "SV-05": [
+   1523,
+   773,
+   23.1
+  ],
+  "SV-06": [
+   305,
+   133,
+   23.7
+  ],
+  "SV-07": [
+   9,
+   1,
+   24.0
+  ],
+  "SV-08": [
+   643,
+   325,
+   23.2
+  ],
+  "SV-09": [
+   100,
+   53,
+   24.0
+  ],
+  "SV-10": [
+   112,
+   74,
+   24.0
+  ],
+  "SV-11": [
+   167,
+   87,
+   22.9
+  ],
+  "SV-12": [
+   35,
+   25,
+   24.0
+  ],
+  "SV-13": [
+   23,
+   17,
+   24.0
+  ],
+  "SV-14": [
+   138,
+   92,
+   24.0
+  ],
+  "SV-15": [
+   600,
+   473,
+   23.7
+  ],
+  "SV-16": [
+   68,
+   40,
+   24.0
+  ],
+  "SV-17": [
+   91,
+   39,
+   24.0
+  ],
+  "SV-18": [
+   285,
+   141,
+   23.3
+  ],
+  "SV-19": [
+   66,
+   41,
+   23.2
+  ],
+  "SV-20": [
+   20,
+   10,
+   22.6
+  ],
+  "SV-21": [
+   41,
+   27,
+   22.1
+  ],
+  "SV-22": [
+   6,
+   2,
+   24.0
+  ],
+  "SV-23": [
+   60,
+   28,
+   23.2
+  ],
+  "SV-24": [
+   18,
+   13,
+   22.0
+  ],
+  "SV-25": [
+   4,
+   1,
+   24.0
+  ]
+ },
+ "curva": {
+  "cafe_brasil": [
+   0.812,
+   0.814,
+   0.833,
+   0.826,
+   0.811,
+   0.779,
+   0.734,
+   0.684,
+   0.663,
+   0.711,
+   0.737,
+   0.764
+  ],
+  "PA-ANCON-01": [
+   0.807,
+   0.784,
+   0.766,
+   0.791,
+   0.661,
+   0.878,
+   0.806,
+   0.741,
+   0.827,
+   0.82,
+   0.812,
+   0.819
+  ],
+  "PA-BIOMUSEO-01": [
+   0.615,
+   0.548,
+   0.553,
+   0.466,
+   0.506,
+   0.689,
+   0.652,
+   0.583,
+   0.687,
+   0.675,
+   0.664,
+   0.599
+  ],
+  "PA-PNM-01": [
+   0.775,
+   0.797,
+   0.755,
+   0.762,
+   0.69,
+   0.798,
+   0.871,
+   0.842,
+   0.832,
+   0.817,
+   0.802,
+   0.806
+  ],
+  "SV-01": [
+   0.446,
+   0.365,
+   0.318,
+   0.298,
+   0.418,
+   0.547,
+   0.731,
+   0.744,
+   0.65,
+   0.719,
+   0.728,
+   0.575
+  ],
+  "SV-02": [
+   0.447,
+   0.327,
+   0.304,
+   0.29,
+   0.41,
+   0.632,
+   0.685,
+   0.698,
+   0.697,
+   0.682,
+   0.66,
+   0.53
+  ],
+  "SV-03": [
+   0.49,
+   0.376,
+   0.309,
+   0.306,
+   0.38,
+   0.528,
+   0.741,
+   0.8,
+   0.759,
+   0.709,
+   0.738,
+   0.612
+  ],
+  "SV-04": [
+   0.355,
+   0.316,
+   0.285,
+   0.268,
+   0.342,
+   0.465,
+   0.745,
+   0.779,
+   0.65,
+   0.646,
+   0.685,
+   0.488
+  ],
+  "SV-05": [
+   0.403,
+   0.306,
+   0.281,
+   0.276,
+   0.373,
+   0.704,
+   0.69,
+   0.647,
+   0.692,
+   0.747,
+   0.729,
+   0.554
+  ],
+  "SV-06": [
+   0.497,
+   0.355,
+   0.312,
+   0.324,
+   0.299,
+   0.588,
+   0.752,
+   0.778,
+   0.603,
+   0.705,
+   0.798,
+   0.633
+  ],
+  "SV-07": [
+   0.606,
+   0.534,
+   0.489,
+   0.468,
+   0.264,
+   0.559,
+   0.834,
+   0.809,
+   0.391,
+   0.805,
+   0.895,
+   0.521
+  ],
+  "SV-08": [
+   0.428,
+   0.38,
+   0.351,
+   0.347,
+   0.404,
+   0.626,
+   0.75,
+   0.763,
+   0.669,
+   0.735,
+   0.768,
+   0.548
+  ],
+  "SV-09": [
+   0.606,
+   0.608,
+   0.578,
+   0.511,
+   0.461,
+   0.791,
+   0.715,
+   0.675,
+   0.713,
+   0.684,
+   0.665,
+   0.538
+  ],
+  "SV-10": [
+   0.436,
+   0.352,
+   0.35,
+   0.35,
+   0.342,
+   0.733,
+   0.754,
+   0.775,
+   0.763,
+   0.773,
+   0.785,
+   0.725
+  ],
+  "SV-11": [
+   0.538,
+   0.454,
+   0.428,
+   0.398,
+   0.43,
+   0.659,
+   0.727,
+   0.736,
+   0.776,
+   0.756,
+   0.74,
+   0.608
+  ],
+  "SV-12": [
+   0.535,
+   0.427,
+   0.35,
+   0.342,
+   0.334,
+   0.806,
+   0.749,
+   0.765,
+   0.757,
+   0.781,
+   0.79,
+   0.672
+  ],
+  "SV-13": [
+   0.642,
+   0.432,
+   0.315,
+   0.261,
+   0.286,
+   0.575,
+   0.805,
+   0.811,
+   0.841,
+   0.825,
+   0.839,
+   0.81
+  ],
+  "SV-14": [
+   0.656,
+   0.493,
+   0.211,
+   0.241,
+   0.266,
+   0.557,
+   0.615,
+   0.633,
+   0.741,
+   0.778,
+   0.723,
+   0.622
+  ],
+  "SV-15": [
+   0.435,
+   0.352,
+   0.289,
+   0.268,
+   0.336,
+   0.48,
+   0.748,
+   0.768,
+   0.754,
+   0.734,
+   0.71,
+   0.587
+  ],
+  "SV-16": [
+   0.686,
+   0.677,
+   0.541,
+   0.322,
+   0.23,
+   0.77,
+   0.825,
+   0.759,
+   0.779,
+   0.712,
+   0.763,
+   0.721
+  ],
+  "SV-17": [
+   0.411,
+   0.311,
+   0.279,
+   0.282,
+   0.566,
+   0.593,
+   0.614,
+   0.677,
+   0.709,
+   0.674,
+   0.663,
+   0.534
+  ],
+  "SV-18": [
+   0.392,
+   0.294,
+   0.29,
+   0.277,
+   0.392,
+   0.735,
+   0.702,
+   0.667,
+   0.693,
+   0.729,
+   0.705,
+   0.541
+  ],
+  "SV-19": [
+   0.684,
+   0.56,
+   0.409,
+   0.312,
+   0.405,
+   0.663,
+   0.7,
+   0.642,
+   0.781,
+   0.797,
+   0.786,
+   0.727
+  ],
+  "SV-20": [
+   0.475,
+   0.372,
+   0.354,
+   0.358,
+   0.518,
+   0.791,
+   0.767,
+   0.764,
+   0.766,
+   0.76,
+   0.754,
+   0.635
+  ],
+  "SV-21": [
+   0.341,
+   0.447,
+   0.463,
+   0.466,
+   0.551,
+   0.676,
+   0.738,
+   0.74,
+   0.72,
+   0.664,
+   0.692,
+   0.427
+  ],
+  "SV-22": [
+   0.324,
+   0.267,
+   0.231,
+   0.23,
+   0.185,
+   0.74,
+   0.582,
+   0.377,
+   0.667,
+   0.732,
+   0.707,
+   0.444
+  ],
+  "SV-23": [
+   0.404,
+   0.31,
+   0.279,
+   0.263,
+   0.4,
+   0.777,
+   0.715,
+   0.622,
+   0.726,
+   0.767,
+   0.785,
+   0.567
+  ],
+  "SV-24": [
+   0.297,
+   0.382,
+   0.38,
+   0.341,
+   0.516,
+   0.691,
+   0.688,
+   0.701,
+   0.742,
+   0.835,
+   0.857,
+   0.765
+  ],
+  "SV-25": [
+   0.311,
+   0.236,
+   0.205,
+   0.215,
+   0.377,
+   0.869,
+   0.761,
+   0.476,
+   0.748,
+   0.697,
+   0.509,
+   0.37
+  ]
+ },
+ "giro": {
+  "PA-ANCON-01": [
+   -0.24,
+   -0.1,
+   -0.03,
+   0.2,
+   0.47,
+   0.32,
+   0.3,
+   0.16,
+   -0.15,
+   -0.22,
+   -0.36,
+   -0.34
+  ],
+  "PA-BIOMUSEO-01": [
+   -0.66,
+   -0.54,
+   -0.31,
+   0.1,
+   0.59,
+   0.73,
+   0.71,
+   0.55,
+   0.18,
+   -0.16,
+   -0.49,
+   -0.69
+  ],
+  "PA-PNM-01": [
+   -0.73,
+   -0.65,
+   -0.37,
+   0.14,
+   0.52,
+   0.61,
+   0.65,
+   0.49,
+   0.24,
+   -0.02,
+   -0.34,
+   -0.56
+  ],
+  "SV-01": [
+   -0.89,
+   -0.82,
+   -0.46,
+   0.03,
+   0.51,
+   0.86,
+   0.94,
+   0.78,
+   0.41,
+   -0.08,
+   -0.5,
+   -0.78
+  ],
+  "SV-02": [
+   -0.9,
+   -0.86,
+   -0.57,
+   -0.1,
+   0.44,
+   0.81,
+   0.95,
+   0.85,
+   0.49,
+   0.04,
+   -0.41,
+   -0.74
+  ],
+  "SV-03": [
+   -0.94,
+   -0.81,
+   -0.41,
+   0.1,
+   0.58,
+   0.89,
+   0.95,
+   0.74,
+   0.36,
+   -0.11,
+   -0.53,
+   -0.82
+  ],
+  "SV-04": [
+   -0.92,
+   -0.87,
+   -0.52,
+   -0.02,
+   0.44,
+   0.79,
+   0.92,
+   0.8,
+   0.49,
+   0.03,
+   -0.41,
+   -0.73
+  ],
+  "SV-05": [
+   -0.84,
+   -0.78,
+   -0.52,
+   -0.08,
+   0.45,
+   0.79,
+   0.93,
+   0.82,
+   0.44,
+   -0.02,
+   -0.46,
+   -0.74
+  ],
+  "SV-06": [
+   -0.81,
+   -0.73,
+   -0.36,
+   0.13,
+   0.58,
+   0.85,
+   0.88,
+   0.67,
+   0.25,
+   -0.18,
+   -0.55,
+   -0.74
+  ],
+  "SV-07": [
+   -0.45,
+   -0.47,
+   -0.13,
+   0.25,
+   0.47,
+   0.57,
+   0.52,
+   0.34,
+   0.06,
+   -0.2,
+   -0.48,
+   -0.48
+  ],
+  "SV-08": [
+   -0.88,
+   -0.84,
+   -0.52,
+   -0.05,
+   0.45,
+   0.8,
+   0.92,
+   0.82,
+   0.47,
+   0.0,
+   -0.45,
+   -0.73
+  ],
+  "SV-09": [
+   -0.61,
+   -0.66,
+   -0.51,
+   -0.17,
+   0.32,
+   0.48,
+   0.56,
+   0.59,
+   0.4,
+   0.2,
+   -0.17,
+   -0.43
+  ],
+  "SV-10": [
+   -0.86,
+   -0.75,
+   -0.46,
+   0.02,
+   0.52,
+   0.82,
+   0.91,
+   0.78,
+   0.36,
+   -0.1,
+   -0.49,
+   -0.75
+  ],
+  "SV-11": [
+   -0.92,
+   -0.8,
+   -0.45,
+   0.06,
+   0.57,
+   0.86,
+   0.94,
+   0.78,
+   0.39,
+   -0.07,
+   -0.53,
+   -0.82
+  ],
+  "SV-12": [
+   -0.82,
+   -0.73,
+   -0.44,
+   0.03,
+   0.55,
+   0.82,
+   0.87,
+   0.72,
+   0.31,
+   -0.1,
+   -0.49,
+   -0.73
+  ],
+  "SV-13": [
+   -0.85,
+   -0.62,
+   -0.21,
+   0.33,
+   0.76,
+   0.94,
+   0.88,
+   0.56,
+   0.09,
+   -0.35,
+   -0.68,
+   -0.86
+  ],
+  "SV-14": [
+   -0.77,
+   -0.51,
+   -0.1,
+   0.38,
+   0.81,
+   0.94,
+   0.81,
+   0.44,
+   -0.01,
+   -0.39,
+   -0.74,
+   -0.86
+  ],
+  "SV-15": [
+   -0.94,
+   -0.8,
+   -0.41,
+   0.12,
+   0.59,
+   0.88,
+   0.95,
+   0.74,
+   0.37,
+   -0.11,
+   -0.54,
+   -0.84
+  ],
+  "SV-16": [
+   -0.63,
+   -0.49,
+   -0.17,
+   0.29,
+   0.7,
+   0.72,
+   0.57,
+   0.34,
+   0.0,
+   -0.26,
+   -0.48,
+   -0.6
+  ],
+  "SV-17": [
+   -0.87,
+   -0.81,
+   -0.56,
+   -0.17,
+   0.33,
+   0.78,
+   0.94,
+   0.86,
+   0.54,
+   0.06,
+   -0.38,
+   -0.72
+  ],
+  "SV-18": [
+   -0.84,
+   -0.81,
+   -0.59,
+   -0.16,
+   0.38,
+   0.75,
+   0.91,
+   0.85,
+   0.5,
+   0.06,
+   -0.38,
+   -0.69
+  ],
+  "SV-19": [
+   -0.74,
+   -0.47,
+   -0.11,
+   0.38,
+   0.81,
+   0.93,
+   0.79,
+   0.43,
+   -0.02,
+   -0.43,
+   -0.73,
+   -0.84
+  ],
+  "SV-20": [
+   -0.85,
+   -0.84,
+   -0.62,
+   -0.2,
+   0.35,
+   0.75,
+   0.93,
+   0.87,
+   0.53,
+   0.09,
+   -0.34,
+   -0.67
+  ],
+  "SV-21": [
+   -0.79,
+   -0.91,
+   -0.76,
+   -0.44,
+   0.02,
+   0.45,
+   0.77,
+   0.93,
+   0.83,
+   0.43,
+   -0.06,
+   -0.45
+  ],
+  "SV-22": [
+   -0.68,
+   -0.56,
+   -0.38,
+   -0.0,
+   0.47,
+   0.67,
+   0.77,
+   0.67,
+   0.3,
+   -0.09,
+   -0.49,
+   -0.67
+  ],
+  "SV-23": [
+   -0.8,
+   -0.74,
+   -0.52,
+   -0.11,
+   0.42,
+   0.76,
+   0.9,
+   0.8,
+   0.44,
+   -0.02,
+   -0.44,
+   -0.7
+  ],
+  "SV-24": [
+   -0.8,
+   -0.64,
+   -0.39,
+   0.01,
+   0.44,
+   0.77,
+   0.87,
+   0.77,
+   0.39,
+   -0.16,
+   -0.52,
+   -0.73
+  ],
+  "SV-25": [
+   -0.68,
+   -0.77,
+   -0.74,
+   -0.4,
+   0.13,
+   0.49,
+   0.76,
+   0.82,
+   0.63,
+   0.32,
+   -0.1,
+   -0.47
+  ]
+ },
+ "aprendizaje": {
+  "1": [
+   [
+    5,
+    0.897,
+    0.869,
+    0.917
+   ],
+   [
+    10,
+    0.924,
+    0.909,
+    0.943
+   ],
+   [
+    15,
+    0.928,
+    0.908,
+    0.945
+   ],
+   [
+    20,
+    0.928,
+    0.908,
+    0.947
+   ],
+   [
+    30,
+    0.941,
+    0.928,
+    0.957
+   ],
+   [
+    50,
+    0.941,
+    0.93,
+    0.953
+   ],
+   [
+    80,
+    0.944,
+    0.933,
+    0.953
+   ],
+   [
+    120,
+    0.951,
+    0.935,
+    0.968
+   ],
+   [
+    160,
+    0.949,
+    0.932,
+    0.968
+   ]
+  ],
+  "2": [
+   [
+    5,
+    0.758,
+    0.697,
+    0.809
+   ],
+   [
+    10,
+    0.807,
+    0.768,
+    0.833
+   ],
+   [
+    15,
+    0.823,
+    0.781,
+    0.863
+   ],
+   [
+    20,
+    0.839,
+    0.808,
+    0.867
+   ],
+   [
+    30,
+    0.854,
+    0.823,
+    0.885
+   ]
+  ],
+  "3": [
+   [
+    5,
+    0.889,
+    0.849,
+    0.92
+   ],
+   [
+    10,
+    0.911,
+    0.879,
+    0.939
+   ],
+   [
+    15,
+    0.921,
+    0.869,
+    0.969
+   ],
+   [
+    20,
+    0.921,
+    0.841,
+    0.987
+   ]
+  ]
+ }
+}
