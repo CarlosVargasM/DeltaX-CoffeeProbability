@@ -1,0 +1,107 @@
+{
+ "esquema": "deltax.tabla-cientifica.v1",
+ "fecha": "2027-01-01",
+ "tablas": {
+  "embrapa_48_modelos.csv": {
+   "titulo": "Los 48 modelos brasileños, ejecutados por DeltaX sobre sus propias muestras",
+   "tipo": "cálculo",
+   "filas": 48,
+   "fuente": "Embrapa, doi 10.48432/4HRRJQ; DeltaX-CoffeeProbability",
+   "periodo": "Publicación de Embrapa, entrenada en Brasil",
+   "columnas_y_unidades": {
+    "nivel": "1 uso humano o natural; 2 pasto, permanente o temporal; 3 café o forestal",
+    "modelo": "variables y parte usada para entrenar",
+    "acierto": "0 a 1, en Brasil",
+    "errores_en_su_prueba": "número",
+    "errores_en_todas_las_muestras": "número",
+    "variables": "cuántas usa de verdad"
+   },
+   "control_de_calidad": "Errores iguales a los declarados en los 48 modelos",
+   "notas": null,
+   "alcance_territorial": {
+    "aplica": false
+   },
+   "licencia": "Métricas de DeltaX. Los modelos y muestras son CC BY-NC 4.0 y no se copian aquí",
+   "programa": "embrapa_adaptacion.py",
+   "actualizacion": "No cambia",
+   "la_pueden_leer": [
+    "DeltaX-AI"
+   ],
+   "bytes": 1550,
+   "sha256": "733411fe18cc857b7e9dc353ff2e4111f48a4707525da6ba72f5ca45fc229792"
+  },
+  "embrapa_prueba_el_salvador.json": {
+   "titulo": "Prueba de aplicabilidad en los 28 territorios: parecido con las muestras de Brasil, ritmo del año y muestras necesarias",
+   "tipo": "cálculo",
+   "filas": 3,
+   "fuente": "modelos/embrapa_adaptacion.py",
+   "periodo": "Un año de satélite",
+   "columnas_y_unidades": {
+    "dentro": "parte de las celdas que se parece a lo que el modelo aprendió",
+    "clases": "qué respondería el modelo; no es un mapa validado"
+   },
+   "control_de_calidad": "Sin validación en El Salvador: no es un mapa de café",
+   "notas": null,
+   "alcance_territorial": {
+    "aplica": true,
+    "aviso": "Cada fila describe las parcelas que el maestro asigna al territorio, no un límite confirmado de la cooperativa. En los territorios en revisión hay señales de que esas parcelas no corresponden a su finca: no use sus filas como dato de la cooperativa.",
+    "en_revision": [
+     "SV-02",
+     "SV-04",
+     "SV-05",
+     "SV-06",
+     "SV-07",
+     "SV-08",
+     "SV-10",
+     "SV-17",
+     "SV-18",
+     "SV-20",
+     "SV-21",
+     "SV-23",
+     "SV-25"
+    ],
+    "detalle": "DeltaX-MRV, panama-dashboard-2027/consumo/alcance_territorial.json"
+   },
+   "licencia": "Cálculo de DeltaX",
+   "programa": "embrapa_adaptacion.py",
+   "actualizacion": "Al tener parcelas de campo",
+   "la_pueden_leer": [
+    "DeltaX-AI"
+   ],
+   "bytes": 38699,
+   "sha256": "aa81890228ffceaf65681569d4ced8bd470272c19563ddb907b7f2ca18b0009f"
+  },
+  "embrapa_originales_en_deltax.csv": {
+   "titulo": "Respuesta de los 12 modelos de bandas originales a las series de DeltaX",
+   "tipo": "cálculo",
+   "filas": 3204,
+   "fuente": "modelos/embrapa_en_salvador.R",
+   "periodo": "Un año de satélite",
+   "columnas_y_unidades": {
+    "nivel": "1 a 3",
+    "entrenado_con": "parte de las muestras",
+    "giro_meses": "meses que se corrió el calendario",
+    "banda_infrarroja_corta": "B11 o B12 de Sentinel-2",
+    "lugar": "territorio o Brasil, control",
+    "clase_real": "solo en Brasil",
+    "series": "número",
+    "clase_respondida": "lo que dice el modelo",
+    "parte": "0 a 1",
+    "votos": "seguridad del modelo, 0 a 1"
+   },
+   "control_de_calidad": "Sin validación en El Salvador: no es un mapa de café",
+   "notas": null,
+   "alcance_territorial": {
+    "aplica": false
+   },
+   "licencia": "Cálculo de DeltaX",
+   "programa": "embrapa_en_salvador.R",
+   "actualizacion": "No cambia",
+   "la_pueden_leer": [
+    "DeltaX-AI"
+   ],
+   "bytes": 122034,
+   "sha256": "caf09aae29f8e94f624918f7c07dbf6a40ff9ac69bbac8731ba97d85c06303b5"
+  }
+ }
+}
