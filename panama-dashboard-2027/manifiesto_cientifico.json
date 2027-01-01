@@ -6,8 +6,8 @@
  },
  {
   "archivo": "datos/cientificos/README.md",
-  "bytes": 1916,
-  "sha256": "b58c49ff0caa249788e4f202d6ae15d488bd7d2cfc1fb3e15317597a798b13fb"
+  "bytes": 2645,
+  "sha256": "01c4c1b2eed3db24d148e6e916b538ad667ff388313c625ee961f5faf3eb5634"
  },
  {
   "archivo": "datos/cientificos/embrapa_48_modelos.csv",
@@ -26,8 +26,8 @@
  },
  {
   "archivo": "datos/cientificos/metadatos.json",
-  "bytes": 3771,
-  "sha256": "983529bf4b33d720a4b3bd220888275be2c60a2d647badad3d2e7677c35d1706"
+  "bytes": 3841,
+  "sha256": "d5d49388ba7b000cbf1ba073fc8c90865f5b4af80a56cfbecb9cccc17726b28e"
  },
  {
   "archivo": "programas/embrapa_adaptacion.py",
